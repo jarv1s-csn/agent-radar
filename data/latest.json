@@ -1,26 +1,81 @@
 {
- "generated_at": "2026-11-09T07:55:14+00:00",
+ "generated_at": "2026-11-16T07:57:14+00:00",
  "gain_days": 7,
  "fastest_rising": [
+  {
+   "repo": "anthropics/claude-code",
+   "number": 84862,
+   "title": "[FEATURE] Passkey (WebAuthn) sign-in for Claude accounts, across every surface",
+   "url": "https://github.com/anthropics/claude-code/issues/84862",
+   "created_at": "2026-08-07T16:25:38Z",
+   "updated_at": "2026-11-13T21:50:39Z",
+   "labels": [
+    "enhancement",
+    "area:auth"
+   ],
+   "comments": 46,
+   "thumbs_up": 214,
+   "gain": 45,
+   "kind": "request",
+   "age_days": 100.6,
+   "velocity": 2.13
+  },
   {
    "repo": "anthropics/claude-code",
    "number": 18435,
    "title": "[FEATURE] Add the ability to manage multiple Claude accounts within the Claude Desktop app with easy switching between profiles.",
    "url": "https://github.com/anthropics/claude-code/issues/18435",
    "created_at": "2026-01-15T22:31:59Z",
-   "updated_at": "2026-11-06T05:59:32Z",
+   "updated_at": "2026-11-16T04:45:50Z",
    "labels": [
     "enhancement",
     "area:auth",
     "area:ide",
     "area:desktop"
    ],
-   "comments": 236,
-   "thumbs_up": 1022,
-   "gain": 40,
+   "comments": 245,
+   "thumbs_up": 1057,
+   "gain": 36,
    "kind": "request",
-   "age_days": 297.4,
-   "velocity": 3.44
+   "age_days": 304.4,
+   "velocity": 3.47
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 89673,
+   "title": "[FEATURE] Desktop app: option to make Enter insert a newline and Ctrl+Enter submit in the chat composer",
+   "url": "https://github.com/anthropics/claude-code/issues/89673",
+   "created_at": "2026-08-26T01:06:27Z",
+   "updated_at": "2026-11-14T17:01:15Z",
+   "labels": [
+    "enhancement",
+    "area:desktop",
+    "keybindings"
+   ],
+   "comments": 25,
+   "thumbs_up": 116,
+   "gain": 22,
+   "kind": "request",
+   "age_days": 82.3,
+   "velocity": 1.41
+  },
+  {
+   "repo": "openai/codex",
+   "number": 58530,
+   "title": "Please preserve separate ChatGPT High and Codex/Work allowances on Plus (confirmed December 2026 change)",
+   "url": "https://github.com/openai/codex/issues/58530",
+   "created_at": "2026-10-31T10:17:51Z",
+   "updated_at": "2026-11-14T00:21:07Z",
+   "labels": [
+    "enhancement",
+    "rate-limits"
+   ],
+   "comments": 32,
+   "thumbs_up": 56,
+   "gain": 19,
+   "kind": "request",
+   "age_days": 15.9,
+   "velocity": 3.52
   },
   {
    "repo": "anthropics/claude-code",
@@ -36,103 +91,11 @@
     "memory"
    ],
    "comments": 37,
-   "thumbs_up": 457,
-   "gain": 20,
-   "kind": "request",
-   "age_days": 248.9,
-   "velocity": 1.84
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 84862,
-   "title": "[FEATURE] Passkey (WebAuthn) sign-in for Claude accounts, across every surface",
-   "url": "https://github.com/anthropics/claude-code/issues/84862",
-   "created_at": "2026-08-07T16:25:38Z",
-   "updated_at": "2026-11-08T15:06:03Z",
-   "labels": [
-    "enhancement",
-    "area:auth"
-   ],
-   "comments": 31,
-   "thumbs_up": 169,
-   "gain": 18,
-   "kind": "request",
-   "age_days": 93.6,
-   "velocity": 1.8
-  },
-  {
-   "repo": "openai/codex",
-   "number": 58530,
-   "title": "Please preserve separate ChatGPT High and Codex/Work allowances on Plus (confirmed December 2026 change)",
-   "url": "https://github.com/openai/codex/issues/58530",
-   "created_at": "2026-10-31T10:17:51Z",
-   "updated_at": "2026-11-09T02:56:29Z",
-   "labels": [
-    "enhancement",
-    "rate-limits"
-   ],
-   "comments": 29,
-   "thumbs_up": 37,
+   "thumbs_up": 473,
    "gain": 16,
    "kind": "request",
-   "age_days": 8.9,
-   "velocity": 4.16
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 86879,
-   "title": "Feature request: a supported way to disable the agent_summary spinner (22.7% of requests, ~18% of weighted tokens in a subagent-heavy session)",
-   "url": "https://github.com/anthropics/claude-code/issues/86879",
-   "created_at": "2026-08-15T10:29:21Z",
-   "updated_at": "2026-11-05T11:10:05Z",
-   "labels": [
-    "enhancement",
-    "platform:macos",
-    "area:cost",
-    "area:agents"
-   ],
-   "comments": 13,
-   "thumbs_up": 121,
-   "gain": 15,
-   "kind": "request",
-   "age_days": 85.9,
-   "velocity": 1.41
-  },
-  {
-   "repo": "anomalyco/opencode",
-   "number": 59387,
-   "title": "Free tier issues: read this first, then post your report here",
-   "url": "https://github.com/anomalyco/opencode/issues/59387",
-   "created_at": "2026-10-26T20:02:23Z",
-   "updated_at": "2026-11-08T23:13:08Z",
-   "labels": [
-    "zen"
-   ],
-   "comments": 333,
-   "thumbs_up": 25,
-   "gain": 12,
-   "kind": "unlabeled",
-   "age_days": 13.5,
+   "age_days": 255.9,
    "velocity": 1.85
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 15942,
-   "title": "Add support for Visual Studio 2026 Integration",
-   "url": "https://github.com/anthropics/claude-code/issues/15942",
-   "created_at": "2026-01-01T02:42:34Z",
-   "updated_at": "2026-11-08T12:16:05Z",
-   "labels": [
-    "enhancement",
-    "platform:windows",
-    "area:ide"
-   ],
-   "comments": 157,
-   "thumbs_up": 489,
-   "gain": 11,
-   "kind": "request",
-   "age_days": 312.2,
-   "velocity": 1.57
   },
   {
    "repo": "anthropics/claude-code",
@@ -140,73 +103,114 @@
    "title": "[FEATURE] Support multiple Connector accounts (same connector, different accounts) in Claude and Claude Code on the web (claude.ai/code)",
    "url": "https://github.com/anthropics/claude-code/issues/27302",
    "created_at": "2026-02-21T02:14:14Z",
-   "updated_at": "2026-11-08T23:23:37Z",
+   "updated_at": "2026-11-13T06:44:47Z",
    "labels": [
     "enhancement",
     "area:auth"
    ],
-   "comments": 299,
-   "thumbs_up": 454,
-   "gain": 11,
+   "comments": 309,
+   "thumbs_up": 469,
+   "gain": 15,
    "kind": "request",
-   "age_days": 261.2,
-   "velocity": 1.74
+   "age_days": 268.2,
+   "velocity": 1.75
   },
   {
    "repo": "anthropics/claude-code",
-   "number": 89673,
-   "title": "[FEATURE] Desktop app: option to make Enter insert a newline and Ctrl+Enter submit in the chat composer",
-   "url": "https://github.com/anthropics/claude-code/issues/89673",
-   "created_at": "2026-08-26T01:06:27Z",
-   "updated_at": "2026-11-07T21:32:00Z",
+   "number": 102010,
+   "title": "[FEATURE] Grouping of Artifacts in the gallery",
+   "url": "https://github.com/anthropics/claude-code/issues/102010",
+   "created_at": "2026-10-14T09:40:08Z",
+   "updated_at": "2026-10-19T12:52:00Z",
    "labels": [
-    "enhancement",
-    "area:desktop",
-    "keybindings"
+    "enhancement"
    ],
-   "comments": 22,
-   "thumbs_up": 96,
-   "gain": 11,
+   "comments": 1,
+   "thumbs_up": 16,
+   "gain": 12,
    "kind": "request",
-   "age_days": 75.3,
-   "velocity": 1.28
+   "age_days": 32.9,
+   "velocity": 0.49
   },
   {
    "repo": "anthropics/claude-code",
-   "number": 107175,
-   "title": "[FEATURE] Use Varlink for cross-session messaging",
-   "url": "https://github.com/anthropics/claude-code/issues/107175",
-   "created_at": "2026-11-04T10:02:10Z",
-   "updated_at": "2026-11-07T10:17:26Z",
+   "number": 102755,
+   "title": "Claude in Chrome: send a displayName for the session tab group from the CLI",
+   "url": "https://github.com/anthropics/claude-code/issues/102755",
+   "created_at": "2026-10-16T13:28:36Z",
+   "updated_at": "2026-10-16T13:29:56Z",
    "labels": [
     "enhancement",
-    "platform:linux",
-    "area:core"
+    "area:cli",
+    "area:chrome"
    ],
-   "comments": 3,
+   "comments": 0,
    "thumbs_up": 10,
    "gain": 10,
    "kind": "request",
-   "age_days": 4.9,
-   "velocity": 2.04
+   "age_days": 30.8,
+   "velocity": 0.32
   },
   {
    "repo": "anthropics/claude-code",
-   "number": 36151,
-   "title": "[FEATURE] Multi-account switching in Claude Mobile app without shared email",
-   "url": "https://github.com/anthropics/claude-code/issues/36151",
-   "created_at": "2026-03-19T10:34:27Z",
-   "updated_at": "2026-09-29T14:58:12Z",
+   "number": 79305,
+   "title": "Desktop app: support custom themes / accent colors (parity with CLI custom theme system)",
+   "url": "https://github.com/anthropics/claude-code/issues/79305",
+   "created_at": "2026-07-20T04:12:11Z",
+   "updated_at": "2026-11-14T16:05:24Z",
    "labels": [
-    "invalid",
-    "area:auth"
+    "enhancement",
+    "platform:windows",
+    "platform:macos",
+    "area:ui",
+    "area:desktop"
    ],
-   "comments": 188,
-   "thumbs_up": 776,
+   "comments": 39,
+   "thumbs_up": 101,
+   "gain": 9,
+   "kind": "request",
+   "age_days": 119.2,
+   "velocity": 0.85
+  },
+  {
+   "repo": "anomalyco/opencode",
+   "number": 38528,
+   "title": "V2: port LSP and formatter services",
+   "url": "https://github.com/anomalyco/opencode/issues/38528",
+   "created_at": "2026-07-23T16:01:40Z",
+   "updated_at": "2026-11-13T12:11:17Z",
+   "labels": [
+    "enhancement",
+    "core",
+    "2.0"
+   ],
+   "comments": 13,
+   "thumbs_up": 47,
    "gain": 7,
    "kind": "request",
-   "age_days": 234.9,
-   "velocity": 3.3
+   "age_days": 115.7,
+   "velocity": 0.41
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "number": 153396,
+   "title": "[Feature]: Team Gateway: bring your own Slack app per agent (keep bot name and avatar)",
+   "url": "https://github.com/NousResearch/hermes-agent/issues/153396",
+   "created_at": "2026-11-11T10:55:09Z",
+   "updated_at": "2026-11-11T23:09:36Z",
+   "labels": [
+    "type/feature",
+    "comp/gateway",
+    "platform/slack",
+    "area/auth",
+    "P2"
+   ],
+   "comments": 8,
+   "thumbs_up": 7,
+   "gain": 7,
+   "kind": "request",
+   "age_days": 4.9,
+   "velocity": 1.44
   },
   {
    "repo": "anthropics/claude-code",
@@ -214,77 +218,74 @@
    "title": "FEATURE: Multi-window support in Claude Code Desktop",
    "url": "https://github.com/anthropics/claude-code/issues/30154",
    "created_at": "2026-03-02T19:02:12Z",
-   "updated_at": "2026-11-06T18:44:25Z",
+   "updated_at": "2026-11-13T14:06:48Z",
    "labels": [
     "enhancement",
     "platform:macos",
     "area:desktop"
    ],
-   "comments": 81,
-   "thumbs_up": 269,
-   "gain": 7,
+   "comments": 84,
+   "thumbs_up": 275,
+   "gain": 6,
    "kind": "request",
-   "age_days": 251.5,
-   "velocity": 1.07
+   "age_days": 258.5,
+   "velocity": 1.06
   },
   {
    "repo": "anthropics/claude-code",
-   "number": 102264,
-   "title": "[FEATURE] Bring back the usage stats panel on the Desktop new session screen",
-   "url": "https://github.com/anthropics/claude-code/issues/102264",
-   "created_at": "2026-10-15T03:30:00Z",
-   "updated_at": "2026-10-28T14:26:20Z",
+   "number": 23134,
+   "title": "Feature Request: Option to disable paste text collapse in input field",
+   "url": "https://github.com/anthropics/claude-code/issues/23134",
+   "created_at": "2026-02-04T16:51:31Z",
+   "updated_at": "2026-11-13T12:35:39Z",
    "labels": [
     "enhancement",
-    "platform:windows",
-    "area:ui",
-    "area:desktop"
+    "area:tui"
    ],
-   "comments": 2,
-   "thumbs_up": 94,
-   "gain": 7,
+   "comments": 57,
+   "thumbs_up": 169,
+   "gain": 6,
    "kind": "request",
-   "age_days": 25.2,
-   "velocity": 3.73
+   "age_days": 284.6,
+   "velocity": 0.59
   },
   {
    "repo": "anthropics/claude-code",
-   "number": 105159,
-   "title": "[FEATURE] Claude Desktop Code tab: revert sidebar shimmer, old status colours, remove code icon (or make optional)",
-   "url": "https://github.com/anthropics/claude-code/issues/105159",
-   "created_at": "2026-10-26T10:25:01Z",
-   "updated_at": "2026-11-05T15:21:50Z",
+   "number": 103436,
+   "title": "[Desktop] Let me give projects and individual sessions a color in the Code tab sidebar",
+   "url": "https://github.com/anthropics/claude-code/issues/103436",
+   "created_at": "2026-10-19T11:20:58Z",
+   "updated_at": "2026-11-09T14:09:03Z",
    "labels": [
     "enhancement",
-    "platform:windows",
+    "platform:linux",
     "area:ui",
     "area:desktop"
    ],
-   "comments": 6,
+   "comments": 3,
    "thumbs_up": 16,
-   "gain": 7,
+   "gain": 6,
    "kind": "request",
-   "age_days": 13.9,
-   "velocity": 1.15
+   "age_days": 27.9,
+   "velocity": 0.57
   },
   {
    "repo": "openai/codex",
-   "number": 25319,
-   "title": "Scope Codex VS Code chats to the current workspace/project",
-   "url": "https://github.com/openai/codex/issues/25319",
-   "created_at": "2026-05-30T18:33:30Z",
-   "updated_at": "2026-11-03T06:24:44Z",
+   "number": 57687,
+   "title": "[macOS] Allow choosing Chat as the default mode for Popout window",
+   "url": "https://github.com/openai/codex/issues/57687",
+   "created_at": "2026-10-28T09:31:58Z",
+   "updated_at": "2026-11-15T05:39:04Z",
    "labels": [
     "enhancement",
-    "extension",
-    "session"
+    "app"
    ],
-   "comments": 58,
-   "thumbs_up": 133,
+   "comments": 4,
+   "thumbs_up": 14,
    "gain": 6,
    "kind": "request",
-   "age_days": 162.6,
-   "velocity": 0.82
+   "age_days": 18.9,
+   "velocity": 0.74
   }
  ],
  "new_and_climbing": [
@@ -301,11 +302,11 @@
     "app-server"
    ],
    "comments": 19,
-   "thumbs_up": 191,
-   "gain": 4,
+   "thumbs_up": 192,
+   "gain": 1,
    "kind": "request",
-   "age_days": 44.5,
-   "velocity": 4.29
+   "age_days": 51.5,
+   "velocity": 3.73
   },
   {
    "repo": "openai/codex",
@@ -313,17 +314,17 @@
    "title": "Please preserve separate ChatGPT High and Codex/Work allowances on Plus (confirmed December 2026 change)",
    "url": "https://github.com/openai/codex/issues/58530",
    "created_at": "2026-10-31T10:17:51Z",
-   "updated_at": "2026-11-09T02:56:29Z",
+   "updated_at": "2026-11-14T00:21:07Z",
    "labels": [
     "enhancement",
     "rate-limits"
    ],
-   "comments": 29,
-   "thumbs_up": 37,
-   "gain": 16,
+   "comments": 32,
+   "thumbs_up": 56,
+   "gain": 19,
    "kind": "request",
-   "age_days": 8.9,
-   "velocity": 4.16
+   "age_days": 15.9,
+   "velocity": 3.52
   },
   {
    "repo": "anthropics/claude-code",
@@ -339,11 +340,11 @@
     "area:desktop"
    ],
    "comments": 2,
-   "thumbs_up": 94,
-   "gain": 7,
+   "thumbs_up": 99,
+   "gain": 5,
    "kind": "request",
-   "age_days": 25.2,
-   "velocity": 3.73
+   "age_days": 32.2,
+   "velocity": 3.08
   },
   {
    "repo": "anthropics/claude-code",
@@ -359,29 +360,31 @@
    ],
    "comments": 24,
    "thumbs_up": 58,
-   "gain": 2,
+   "gain": 0,
    "kind": "request",
-   "age_days": 25.1,
-   "velocity": 2.31
+   "age_days": 32.2,
+   "velocity": 1.8
   },
   {
-   "repo": "anthropics/claude-code",
-   "number": 107175,
-   "title": "[FEATURE] Use Varlink for cross-session messaging",
-   "url": "https://github.com/anthropics/claude-code/issues/107175",
-   "created_at": "2026-11-04T10:02:10Z",
-   "updated_at": "2026-11-07T10:17:26Z",
+   "repo": "NousResearch/hermes-agent",
+   "number": 153396,
+   "title": "[Feature]: Team Gateway: bring your own Slack app per agent (keep bot name and avatar)",
+   "url": "https://github.com/NousResearch/hermes-agent/issues/153396",
+   "created_at": "2026-11-11T10:55:09Z",
+   "updated_at": "2026-11-11T23:09:36Z",
    "labels": [
-    "enhancement",
-    "platform:linux",
-    "area:core"
+    "type/feature",
+    "comp/gateway",
+    "platform/slack",
+    "area/auth",
+    "P2"
    ],
-   "comments": 3,
-   "thumbs_up": 10,
-   "gain": 10,
+   "comments": 8,
+   "thumbs_up": 7,
+   "gain": 7,
    "kind": "request",
    "age_days": 4.9,
-   "velocity": 2.04
+   "velocity": 1.44
   },
   {
    "repo": "openai/codex",
@@ -389,17 +392,17 @@
    "title": "[macOS] Preserve independent ChatGPT and Codex windows after Classic retirement",
    "url": "https://github.com/openai/codex/issues/58529",
    "created_at": "2026-10-31T10:11:07Z",
-   "updated_at": "2026-11-06T15:52:39Z",
+   "updated_at": "2026-11-15T05:37:41Z",
    "labels": [
     "enhancement",
     "app"
    ],
-   "comments": 3,
-   "thumbs_up": 18,
-   "gain": 5,
+   "comments": 6,
+   "thumbs_up": 22,
+   "gain": 4,
    "kind": "request",
-   "age_days": 8.9,
-   "velocity": 2.02
+   "age_days": 15.9,
+   "velocity": 1.38
   },
   {
    "repo": "anomalyco/opencode",
@@ -407,16 +410,16 @@
    "title": "Free tier issues: read this first, then post your report here",
    "url": "https://github.com/anomalyco/opencode/issues/59387",
    "created_at": "2026-10-26T20:02:23Z",
-   "updated_at": "2026-11-08T23:13:08Z",
+   "updated_at": "2026-11-16T04:06:42Z",
    "labels": [
     "zen"
    ],
-   "comments": 333,
-   "thumbs_up": 25,
-   "gain": 12,
+   "comments": 371,
+   "thumbs_up": 28,
+   "gain": 3,
    "kind": "unlabeled",
-   "age_days": 13.5,
-   "velocity": 1.85
+   "age_days": 20.5,
+   "velocity": 1.37
   },
   {
    "repo": "anomalyco/opencode",
@@ -432,28 +435,8 @@
    "thumbs_up": 31,
    "gain": 0,
    "kind": "unlabeled",
-   "age_days": 23.1,
-   "velocity": 1.34
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 105159,
-   "title": "[FEATURE] Claude Desktop Code tab: revert sidebar shimmer, old status colours, remove code icon (or make optional)",
-   "url": "https://github.com/anthropics/claude-code/issues/105159",
-   "created_at": "2026-10-26T10:25:01Z",
-   "updated_at": "2026-11-05T15:21:50Z",
-   "labels": [
-    "enhancement",
-    "platform:windows",
-    "area:ui",
-    "area:desktop"
-   ],
-   "comments": 6,
-   "thumbs_up": 16,
-   "gain": 7,
-   "kind": "request",
-   "age_days": 13.9,
-   "velocity": 1.15
+   "age_days": 30.1,
+   "velocity": 1.03
   },
   {
    "repo": "anthropics/claude-code",
@@ -470,26 +453,48 @@
     "area:agent-sdk"
    ],
    "comments": 0,
-   "thumbs_up": 17,
-   "gain": 5,
+   "thumbs_up": 21,
+   "gain": 4,
    "kind": "request",
-   "age_days": 15.7,
-   "velocity": 1.08
+   "age_days": 22.7,
+   "velocity": 0.92
   },
   {
-   "repo": "anomalyco/opencode",
-   "number": 48882,
-   "title": "[FEATURE]: Restore the legacy UI with the persistent left sidebar as an option",
-   "url": "https://github.com/anomalyco/opencode/issues/48882",
-   "created_at": "2026-09-14T00:24:33Z",
-   "updated_at": "2026-11-04T02:41:40Z",
-   "labels": [],
-   "comments": 42,
-   "thumbs_up": 46,
-   "gain": 3,
+   "repo": "anthropics/claude-code",
+   "number": 107175,
+   "title": "[FEATURE] Use Varlink for cross-session messaging",
+   "url": "https://github.com/anthropics/claude-code/issues/107175",
+   "created_at": "2026-11-04T10:02:10Z",
+   "updated_at": "2026-11-07T10:17:26Z",
+   "labels": [
+    "enhancement",
+    "platform:linux",
+    "area:core"
+   ],
+   "comments": 3,
+   "thumbs_up": 10,
+   "gain": 0,
    "kind": "request",
-   "age_days": 56.3,
-   "velocity": 0.82
+   "age_days": 11.9,
+   "velocity": 0.84
+  },
+  {
+   "repo": "openai/codex",
+   "number": 57687,
+   "title": "[macOS] Allow choosing Chat as the default mode for Popout window",
+   "url": "https://github.com/openai/codex/issues/57687",
+   "created_at": "2026-10-28T09:31:58Z",
+   "updated_at": "2026-11-15T05:39:04Z",
+   "labels": [
+    "enhancement",
+    "app"
+   ],
+   "comments": 4,
+   "thumbs_up": 14,
+   "gain": 6,
+   "kind": "request",
+   "age_days": 18.9,
+   "velocity": 0.74
   },
   {
    "repo": "anthropics/claude-code",
@@ -497,38 +502,39 @@
    "title": "[FEATURE] Bring back the glowing code-glyph ripple background on the desktop home screen",
    "url": "https://github.com/anthropics/claude-code/issues/102952",
    "created_at": "2026-10-17T08:20:56Z",
-   "updated_at": "2026-11-02T00:52:37Z",
+   "updated_at": "2026-11-15T08:44:52Z",
    "labels": [
     "enhancement",
     "platform:windows",
     "area:ui",
     "area:desktop"
    ],
-   "comments": 11,
-   "thumbs_up": 18,
-   "gain": 0,
+   "comments": 15,
+   "thumbs_up": 19,
+   "gain": 1,
    "kind": "request",
-   "age_days": 23.0,
-   "velocity": 0.78
+   "age_days": 30.0,
+   "velocity": 0.63
   },
   {
    "repo": "anthropics/claude-code",
-   "number": 102116,
-   "title": "Desktop app: allow to show archived sessions in the sidebar",
-   "url": "https://github.com/anthropics/claude-code/issues/102116",
-   "created_at": "2026-10-14T17:16:51Z",
-   "updated_at": "2026-10-29T06:31:56Z",
+   "number": 98439,
+   "title": "[FEATURE] Desktop: assign folders to custom sidebar groups so new sessions are filed automatically",
+   "url": "https://github.com/anthropics/claude-code/issues/98439",
+   "created_at": "2026-09-30T15:32:51Z",
+   "updated_at": "2026-10-25T13:41:58Z",
    "labels": [
+    "enhancement",
     "platform:windows",
-    "feature request",
+    "area:ui",
     "area:desktop"
    ],
-   "comments": 14,
-   "thumbs_up": 18,
-   "gain": 3,
+   "comments": 5,
+   "thumbs_up": 27,
+   "gain": 1,
    "kind": "request",
-   "age_days": 25.6,
-   "velocity": 0.7
+   "age_days": 46.7,
+   "velocity": 0.58
   },
   {
    "repo": "anthropics/claude-code",
@@ -545,30 +551,30 @@
    ],
    "comments": 12,
    "thumbs_up": 23,
-   "gain": 1,
+   "gain": 0,
    "kind": "request",
-   "age_days": 32.8,
-   "velocity": 0.7
+   "age_days": 39.8,
+   "velocity": 0.58
   },
   {
    "repo": "anthropics/claude-code",
-   "number": 98439,
-   "title": "[FEATURE] Desktop: assign folders to custom sidebar groups so new sessions are filed automatically",
-   "url": "https://github.com/anthropics/claude-code/issues/98439",
-   "created_at": "2026-09-30T15:32:51Z",
-   "updated_at": "2026-10-25T13:41:58Z",
+   "number": 103436,
+   "title": "[Desktop] Let me give projects and individual sessions a color in the Code tab sidebar",
+   "url": "https://github.com/anthropics/claude-code/issues/103436",
+   "created_at": "2026-10-19T11:20:58Z",
+   "updated_at": "2026-11-09T14:09:03Z",
    "labels": [
     "enhancement",
-    "platform:windows",
+    "platform:linux",
     "area:ui",
     "area:desktop"
    ],
-   "comments": 5,
-   "thumbs_up": 26,
-   "gain": 1,
+   "comments": 3,
+   "thumbs_up": 16,
+   "gain": 6,
    "kind": "request",
-   "age_days": 39.7,
-   "velocity": 0.66
+   "age_days": 27.9,
+   "velocity": 0.57
   }
  ],
  "fastest_rising_bugs": [
@@ -578,19 +584,61 @@
    "title": "Bug Report: Privacy violation in User-Agent header",
    "url": "https://github.com/anthropics/claude-code/issues/107757",
    "created_at": "2026-11-05T22:13:15Z",
-   "updated_at": "2026-11-09T07:23:29Z",
+   "updated_at": "2026-11-12T22:57:44Z",
    "labels": [
     "bug",
     "platform:macos",
     "area:tools",
     "area:security"
    ],
-   "comments": 112,
-   "thumbs_up": 749,
-   "gain": 749,
+   "comments": 118,
+   "thumbs_up": 798,
+   "gain": 48,
    "kind": "bug",
-   "age_days": 3.4,
-   "velocity": 220.03
+   "age_days": 10.4,
+   "velocity": 76.69
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 109446,
+   "title": "[BUG] 2.1.323 removed subagentStatusLine with no replacement: per-agent context, cost, model and effort are now invisible",
+   "url": "https://github.com/anthropics/claude-code/issues/109446",
+   "created_at": "2026-11-13T02:47:41Z",
+   "updated_at": "2026-11-15T20:11:49Z",
+   "labels": [
+    "bug",
+    "platform:macos",
+    "platform:linux",
+    "area:tui",
+    "regression",
+    "area:statusline"
+   ],
+   "comments": 9,
+   "thumbs_up": 37,
+   "gain": 37,
+   "kind": "bug",
+   "age_days": 3.2,
+   "velocity": 11.51
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 108726,
+   "title": "[BUG] DISABLE_TELEMETRY hides Fable 5.2 from the /model picker because feature flags are ignored",
+   "url": "https://github.com/anthropics/claude-code/issues/108726",
+   "created_at": "2026-11-10T04:41:45Z",
+   "updated_at": "2026-11-13T01:17:06Z",
+   "labels": [
+    "bug",
+    "has repro",
+    "platform:macos",
+    "area:model"
+   ],
+   "comments": 9,
+   "thumbs_up": 25,
+   "gain": 25,
+   "kind": "bug",
+   "age_days": 6.1,
+   "velocity": 4.07
   },
   {
    "repo": "anthropics/claude-code",
@@ -598,7 +646,7 @@
    "title": "[BUG] Headless `claude -p` (entrypoint `sdk-cli`) uses ~1.8× more of the 5-hour window per token than interactive `cli`, same workload",
    "url": "https://github.com/anthropics/claude-code/issues/97074",
    "created_at": "2026-09-25T11:00:35Z",
-   "updated_at": "2026-11-08T02:19:19Z",
+   "updated_at": "2026-11-12T21:55:15Z",
    "labels": [
     "bug",
     "has repro",
@@ -607,50 +655,31 @@
     "area:cli",
     "api:anthropic"
    ],
-   "comments": 73,
-   "thumbs_up": 157,
-   "gain": 20,
+   "comments": 75,
+   "thumbs_up": 175,
+   "gain": 18,
    "kind": "bug",
-   "age_days": 44.9,
-   "velocity": 3.5
+   "age_days": 51.9,
+   "velocity": 3.37
   },
   {
    "repo": "openai/codex",
-   "number": 57641,
-   "title": "Terminal CLI @Browser fails with \"The browser access host is unavailable\" after desktop app update 26.1023.6123.0 (Windows 11, Brave)",
-   "url": "https://github.com/openai/codex/issues/57641",
-   "created_at": "2026-10-28T04:40:23Z",
-   "updated_at": "2026-11-08T22:14:17Z",
+   "number": 60778,
+   "title": "iOS Codex shows “No tasks yet” while existing conversations remain accessible through search",
+   "url": "https://github.com/openai/codex/issues/60778",
+   "created_at": "2026-11-11T10:42:30Z",
+   "updated_at": "2026-11-16T07:02:18Z",
    "labels": [
     "bug",
-    "windows-os",
-    "browser"
+    "iOS",
+    "session"
    ],
-   "comments": 48,
-   "thumbs_up": 30,
-   "gain": 20,
+   "comments": 19,
+   "thumbs_up": 12,
+   "gain": 12,
    "kind": "bug",
-   "age_days": 12.1,
-   "velocity": 2.47
-  },
-  {
-   "repo": "openai/codex",
-   "number": 56655,
-   "title": "UI doesn't start in VS Code extension 26.51021.22027",
-   "url": "https://github.com/openai/codex/issues/56655",
-   "created_at": "2026-10-24T04:29:29Z",
-   "updated_at": "2026-11-09T06:36:47Z",
-   "labels": [
-    "bug",
-    "windows-os",
-    "extension"
-   ],
-   "comments": 52,
-   "thumbs_up": 77,
-   "gain": 19,
-   "kind": "bug",
-   "age_days": 16.1,
-   "velocity": 4.77
+   "age_days": 4.9,
+   "velocity": 2.46
   },
   {
    "repo": "anthropics/claude-code",
@@ -658,33 +687,16 @@
    "title": "[BUG] Over 6k issues labeled with \"has repro\" have been auto-closed since March 2026",
    "url": "https://github.com/anthropics/claude-code/issues/87647",
    "created_at": "2026-08-18T13:42:06Z",
-   "updated_at": "2026-11-08T18:44:20Z",
+   "updated_at": "2026-11-15T12:45:09Z",
    "labels": [
     "bug"
    ],
-   "comments": 20,
-   "thumbs_up": 137,
-   "gain": 12,
+   "comments": 21,
+   "thumbs_up": 148,
+   "gain": 11,
    "kind": "bug",
-   "age_days": 82.8,
-   "velocity": 1.66
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 81138,
-   "title": "[BUG] Account email (PII) is injected into the model's system prompt without consent, disclosure,",
-   "url": "https://github.com/anthropics/claude-code/issues/81138",
-   "created_at": "2026-07-25T13:43:29Z",
-   "updated_at": "2026-10-30T17:20:31Z",
-   "labels": [
-    "bug"
-   ],
-   "comments": 20,
-   "thumbs_up": 90,
-   "gain": 12,
-   "kind": "bug",
-   "age_days": 106.8,
-   "velocity": 0.84
+   "age_days": 89.8,
+   "velocity": 1.65
   },
   {
    "repo": "openai/codex",
@@ -692,18 +704,57 @@
    "title": "[Desktop] Built-in automation restriction blocks monitoring tasks in external web systems, conflicting with Scheduled tasks docs",
    "url": "https://github.com/openai/codex/issues/59546",
    "created_at": "2026-11-05T01:58:14Z",
-   "updated_at": "2026-11-08T19:32:48Z",
+   "updated_at": "2026-11-16T01:10:17Z",
    "labels": [
     "bug",
     "app",
     "automations"
    ],
-   "comments": 8,
-   "thumbs_up": 12,
-   "gain": 12,
+   "comments": 19,
+   "thumbs_up": 21,
+   "gain": 9,
    "kind": "bug",
-   "age_days": 4.2,
-   "velocity": 2.82
+   "age_days": 11.2,
+   "velocity": 1.87
+  },
+  {
+   "repo": "openai/codex",
+   "number": 57641,
+   "title": "Terminal CLI @Browser fails with \"The browser access host is unavailable\" after desktop app update 26.1023.6123.0 (Windows 11, Brave)",
+   "url": "https://github.com/openai/codex/issues/57641",
+   "created_at": "2026-10-28T04:40:23Z",
+   "updated_at": "2026-11-12T16:54:04Z",
+   "labels": [
+    "bug",
+    "windows-os",
+    "browser"
+   ],
+   "comments": 52,
+   "thumbs_up": 38,
+   "gain": 8,
+   "kind": "bug",
+   "age_days": 19.1,
+   "velocity": 1.99
+  },
+  {
+   "repo": "openai/codex",
+   "number": 50771,
+   "title": "Codex keeps stopping or losing the task before the work is done",
+   "url": "https://github.com/openai/codex/issues/50771",
+   "created_at": "2026-10-04T02:52:14Z",
+   "updated_at": "2026-11-11T13:03:35Z",
+   "labels": [
+    "bug",
+    "model-behavior",
+    "context",
+    "app"
+   ],
+   "comments": 24,
+   "thumbs_up": 25,
+   "gain": 8,
+   "kind": "bug",
+   "age_days": 43.2,
+   "velocity": 0.58
   },
   {
    "repo": "openai/codex",
@@ -711,225 +762,187 @@
    "title": "Windows: local projects disappear after app update and switching back to personal account",
    "url": "https://github.com/openai/codex/issues/59895",
    "created_at": "2026-11-06T12:09:09Z",
-   "updated_at": "2026-11-09T07:38:17Z",
+   "updated_at": "2026-11-15T09:06:16Z",
    "labels": [
     "bug",
     "windows-os",
     "app",
     "session"
    ],
-   "comments": 37,
-   "thumbs_up": 12,
-   "gain": 12,
+   "comments": 71,
+   "thumbs_up": 19,
+   "gain": 7,
    "kind": "bug",
-   "age_days": 2.8,
-   "velocity": 4.25
-  },
-  {
-   "repo": "openai/codex",
-   "number": 56691,
-   "title": "[BUG] Codex 26.1021.22027 fails to start UI in VS Code 1.143.1 on Windows",
-   "url": "https://github.com/openai/codex/issues/56691",
-   "created_at": "2026-10-24T09:46:40Z",
-   "updated_at": "2026-11-06T06:24:43Z",
-   "labels": [
-    "bug",
-    "windows-os",
-    "extension"
-   ],
-   "comments": 50,
-   "thumbs_up": 53,
-   "gain": 10,
-   "kind": "bug",
-   "age_days": 15.9,
-   "velocity": 3.33
-  },
-  {
-   "repo": "openai/codex",
-   "number": 56928,
-   "title": "Browser automation unavailable: “The browser access host is unavailable”",
-   "url": "https://github.com/openai/codex/issues/56928",
-   "created_at": "2026-10-25T17:09:48Z",
-   "updated_at": "2026-11-08T12:27:33Z",
-   "labels": [
-    "bug",
-    "app",
-    "browser"
-   ],
-   "comments": 14,
-   "thumbs_up": 14,
-   "gain": 10,
-   "kind": "bug",
-   "age_days": 14.6,
-   "velocity": 0.96
+   "age_days": 9.8,
+   "velocity": 1.93
   }
  ],
  "coverage": [
   {
    "repo": "anthropics/claude-code",
    "window": "new",
-   "total": 11935,
+   "total": 11847,
    "fetched": 100,
    "cutoff": 10
   },
   {
    "repo": "anthropics/claude-code",
    "window": "mid",
-   "total": 4173,
+   "total": 4342,
    "fetched": 100,
    "cutoff": 72
   },
   {
    "repo": "anthropics/claude-code",
    "window": "top",
-   "total": 16267,
+   "total": 16354,
    "fetched": 100,
    "cutoff": 80
   },
   {
    "repo": "openai/codex",
    "window": "new",
-   "total": 11379,
+   "total": 11079,
    "fetched": 100,
    "cutoff": 9
   },
   {
    "repo": "openai/codex",
    "window": "mid",
-   "total": 15271,
+   "total": 16287,
    "fetched": 100,
    "cutoff": 38
   },
   {
    "repo": "openai/codex",
    "window": "top",
-   "total": 26739,
+   "total": 27461,
    "fetched": 100,
    "cutoff": 45
   },
   {
    "repo": "anomalyco/opencode",
    "window": "new",
-   "total": 2307,
+   "total": 2274,
    "fetched": 100,
    "cutoff": 1
   },
   {
    "repo": "anomalyco/opencode",
    "window": "mid",
-   "total": 350,
+   "total": 371,
    "fetched": 100,
-   "cutoff": 1
+   "cutoff": 2
   },
   {
    "repo": "anomalyco/opencode",
    "window": "top",
-   "total": 2659,
+   "total": 2645,
    "fetched": 100,
    "cutoff": 4
   },
   {
    "repo": "google-gemini/gemini-cli",
    "window": "new",
-   "total": 177,
+   "total": 188,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "google-gemini/gemini-cli",
    "window": "mid",
-   "total": 249,
+   "total": 239,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "google-gemini/gemini-cli",
    "window": "top",
-   "total": 453,
+   "total": 455,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "openclaw/openclaw",
    "window": "new",
-   "total": 3693,
+   "total": 3602,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "openclaw/openclaw",
    "window": "mid",
-   "total": 1126,
+   "total": 1312,
    "fetched": 100,
    "cutoff": 1
   },
   {
    "repo": "openclaw/openclaw",
    "window": "top",
-   "total": 4819,
+   "total": 4914,
    "fetched": 100,
    "cutoff": 1
   },
   {
    "repo": "NousResearch/hermes-agent",
    "window": "new",
-   "total": 8918,
+   "total": 8814,
    "fetched": 100,
    "cutoff": 1
   },
   {
    "repo": "NousResearch/hermes-agent",
    "window": "mid",
-   "total": 10044,
+   "total": 10249,
    "fetched": 100,
    "cutoff": 6
   },
   {
    "repo": "NousResearch/hermes-agent",
    "window": "top",
-   "total": 18962,
+   "total": 19063,
    "fetched": 100,
    "cutoff": 6
   },
   {
    "repo": "cline/cline",
    "window": "new",
-   "total": 364,
+   "total": 362,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "cline/cline",
    "window": "mid",
-   "total": 560,
+   "total": 562,
    "fetched": 100,
    "cutoff": 1
   },
   {
    "repo": "cline/cline",
    "window": "top",
-   "total": 933,
+   "total": 940,
    "fetched": 100,
    "cutoff": 1
   },
   {
    "repo": "aaif-goose/goose",
    "window": "new",
-   "total": 291,
+   "total": 281,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "aaif-goose/goose",
    "window": "mid",
-   "total": 112,
+   "total": 131,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "aaif-goose/goose",
    "window": "top",
-   "total": 403,
+   "total": 412,
    "fetched": 100,
    "cutoff": 0
   }

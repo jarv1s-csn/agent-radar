@@ -1,43 +1,25 @@
 {
- "generated_at": "2026-12-07T09:47:56+00:00",
+ "generated_at": "2026-12-14T15:36:25+00:00",
  "gain_days": 7,
  "fastest_rising": [
-  {
-   "repo": "openai/codex",
-   "number": 58530,
-   "title": "December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
-   "url": "https://github.com/openai/codex/issues/58530",
-   "created_at": "2026-10-31T10:17:51Z",
-   "updated_at": "2026-12-07T08:48:51Z",
-   "labels": [
-    "enhancement",
-    "rate-limits"
-   ],
-   "comments": 103,
-   "thumbs_up": 131,
-   "gain": 34,
-   "kind": "request",
-   "age_days": 37.0,
-   "velocity": 3.54
-  },
   {
    "repo": "anthropics/claude-code",
    "number": 18435,
    "title": "[FEATURE] Add the ability to manage multiple Claude accounts within the Claude Desktop app with easy switching between profiles.",
    "url": "https://github.com/anthropics/claude-code/issues/18435",
    "created_at": "2026-01-15T22:31:59Z",
-   "updated_at": "2026-12-05T19:58:08Z",
+   "updated_at": "2026-12-14T00:21:13Z",
    "labels": [
     "enhancement",
     "area:auth",
     "area:desktop"
    ],
-   "comments": 272,
-   "thumbs_up": 1163,
-   "gain": 33,
+   "comments": 285,
+   "thumbs_up": 1200,
+   "gain": 36,
    "kind": "request",
-   "age_days": 325.5,
-   "velocity": 3.57
+   "age_days": 332.7,
+   "velocity": 3.61
   },
   {
    "repo": "anthropics/claude-code",
@@ -45,134 +27,55 @@
    "title": "[FEATURE] Passkey (WebAuthn) sign-in for Claude accounts, across every surface",
    "url": "https://github.com/anthropics/claude-code/issues/84862",
    "created_at": "2026-08-07T16:25:38Z",
-   "updated_at": "2026-12-07T09:11:15Z",
+   "updated_at": "2026-12-14T15:30:07Z",
    "labels": [
     "enhancement",
     "area:auth"
    ],
-   "comments": 61,
-   "thumbs_up": 261,
-   "gain": 18,
+   "comments": 73,
+   "thumbs_up": 283,
+   "gain": 22,
    "kind": "request",
-   "age_days": 121.7,
-   "velocity": 2.14
-  },
-  {
-   "repo": "anomalyco/opencode",
-   "number": 65419,
-   "title": "[FEATURE]: Built-in Antigravity provider over the `antigravity-acp` runtime",
-   "url": "https://github.com/anomalyco/opencode/issues/65419",
-   "created_at": "2026-11-21T16:03:48Z",
-   "updated_at": "2026-12-05T09:15:58Z",
-   "labels": [
-    "type/feature",
-    "area/providers",
-    "version/v2"
-   ],
-   "comments": 4,
-   "thumbs_up": 22,
-   "gain": 18,
-   "kind": "request",
-   "age_days": 15.7,
-   "velocity": 1.4
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 112408,
-   "title": "[FEATURE] Report the resume command with OSC 7577 (Program Resume Protocol)",
-   "url": "https://github.com/anthropics/claude-code/issues/112408",
-   "created_at": "2026-11-26T05:31:53Z",
-   "updated_at": "2026-12-05T16:42:43Z",
-   "labels": [
-    "enhancement",
-    "area:tui"
-   ],
-   "comments": 3,
-   "thumbs_up": 26,
-   "gain": 17,
-   "kind": "request",
-   "age_days": 11.2,
-   "velocity": 2.33
+   "age_days": 129.0,
+   "velocity": 2.19
   },
   {
    "repo": "openai/codex",
-   "number": 64667,
-   "title": "Support OSC 7577 so Codex CLI threads resume after a terminal restart",
-   "url": "https://github.com/openai/codex/issues/64667",
-   "created_at": "2026-11-30T03:18:21Z",
-   "updated_at": "2026-12-06T16:33:42Z",
+   "number": 58530,
+   "title": "December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
+   "url": "https://github.com/openai/codex/issues/58530",
+   "created_at": "2026-10-31T10:17:51Z",
+   "updated_at": "2026-12-14T15:02:15Z",
    "labels": [
     "enhancement",
-    "TUI",
-    "CLI",
-    "session"
+    "rate-limits"
+   ],
+   "comments": 126,
+   "thumbs_up": 156,
+   "gain": 22,
+   "kind": "request",
+   "age_days": 44.2,
+   "velocity": 3.53
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 115157,
+   "title": "[FEATURE] VS Code new look: keep the prompt cache countdown visible (or add a setting)",
+   "url": "https://github.com/anthropics/claude-code/issues/115157",
+   "created_at": "2026-12-08T12:55:31Z",
+   "updated_at": "2026-12-14T08:46:06Z",
+   "labels": [
+    "enhancement",
+    "platform:windows",
+    "platform:vscode",
+    "area:vscode"
    ],
    "comments": 2,
-   "thumbs_up": 14,
-   "gain": 14,
+   "thumbs_up": 19,
+   "gain": 19,
    "kind": "request",
-   "age_days": 7.3,
-   "velocity": 1.93
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 31005,
-   "title": "Support for AGENTS.md and .agents/skills/, the community has been asking since August 2025",
-   "url": "https://github.com/anthropics/claude-code/issues/31005",
-   "created_at": "2026-03-05T09:26:39Z",
-   "updated_at": "2026-12-04T02:08:13Z",
-   "labels": [
-    "duplicate",
-    "enhancement",
-    "area:core",
-    "memory",
-    "area:skills"
-   ],
-   "comments": 41,
-   "thumbs_up": 519,
-   "gain": 13,
-   "kind": "request",
-   "age_days": 277.0,
-   "velocity": 1.87
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 27302,
-   "title": "[FEATURE] Support multiple Connector accounts (same connector, different accounts) in Claude and Claude Code on the web (claude.ai/code)",
-   "url": "https://github.com/anthropics/claude-code/issues/27302",
-   "created_at": "2026-02-21T02:14:14Z",
-   "updated_at": "2026-12-07T03:32:18Z",
-   "labels": [
-    "enhancement",
-    "area:auth",
-    "area:mcp",
-    "area:claude-code-web",
-    "github-integration"
-   ],
-   "comments": 336,
-   "thumbs_up": 519,
-   "gain": 13,
-   "kind": "request",
-   "age_days": 289.3,
-   "velocity": 1.79
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 114452,
-   "title": "[FEATURE] Per-site read-only opt-in for server-side domain blocks in Claude in Chrome (follow-up to #55580)",
-   "url": "https://github.com/anthropics/claude-code/issues/114452",
-   "created_at": "2026-12-06T18:02:57Z",
-   "updated_at": "2026-12-06T21:24:35Z",
-   "labels": [
-    "enhancement",
-    "area:chrome"
-   ],
-   "comments": 2,
-   "thumbs_up": 13,
-   "gain": 13,
-   "kind": "request",
-   "age_days": 1.0,
-   "velocity": 13.0
+   "age_days": 6.1,
+   "velocity": 3.11
   },
   {
    "repo": "anthropics/claude-code",
@@ -180,17 +83,76 @@
    "title": "Claude in Chrome: please confirm whether blocking Amazon sites (kdp.amazon.com, amazon.com) is intended, and document it",
    "url": "https://github.com/anthropics/claude-code/issues/114337",
    "created_at": "2026-12-06T05:34:10Z",
-   "updated_at": "2026-12-06T22:51:22Z",
+   "updated_at": "2026-12-09T19:51:35Z",
    "labels": [
     "duplicate",
     "area:chrome"
    ],
-   "comments": 8,
-   "thumbs_up": 12,
-   "gain": 12,
+   "comments": 11,
+   "thumbs_up": 29,
+   "gain": 16,
    "kind": "unlabeled",
-   "age_days": 1.2,
-   "velocity": 10.2
+   "age_days": 8.4,
+   "velocity": 3.44
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 31005,
+   "title": "Support for AGENTS.md and .agents/skills/, the community has been asking since August 2025",
+   "url": "https://github.com/anthropics/claude-code/issues/31005",
+   "created_at": "2026-03-05T09:26:39Z",
+   "updated_at": "2026-12-13T00:56:58Z",
+   "labels": [
+    "duplicate",
+    "enhancement",
+    "area:core",
+    "memory",
+    "area:skills"
+   ],
+   "comments": 42,
+   "thumbs_up": 534,
+   "gain": 15,
+   "kind": "request",
+   "age_days": 284.3,
+   "velocity": 1.88
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 113167,
+   "title": "Voice mode missing in Projects after upgrading a claude.ai project",
+   "url": "https://github.com/anthropics/claude-code/issues/113167",
+   "created_at": "2026-11-30T19:48:55Z",
+   "updated_at": "2026-12-10T21:34:50Z",
+   "labels": [
+    "invalid"
+   ],
+   "comments": 5,
+   "thumbs_up": 22,
+   "gain": 15,
+   "kind": "unlabeled",
+   "age_days": 13.8,
+   "velocity": 1.59
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 27302,
+   "title": "[FEATURE] Support multiple Connector accounts (same connector, different accounts) in Claude and Claude Code on the web (claude.ai/code)",
+   "url": "https://github.com/anthropics/claude-code/issues/27302",
+   "created_at": "2026-02-21T02:14:14Z",
+   "updated_at": "2026-12-14T10:32:42Z",
+   "labels": [
+    "enhancement",
+    "area:auth",
+    "area:mcp",
+    "area:claude-code-web",
+    "github-integration"
+   ],
+   "comments": 342,
+   "thumbs_up": 533,
+   "gain": 14,
+   "kind": "request",
+   "age_days": 296.6,
+   "velocity": 1.8
   },
   {
    "repo": "openai/codex",
@@ -204,82 +166,205 @@
     "dots"
    ],
    "comments": 3,
-   "thumbs_up": 23,
-   "gain": 11,
+   "thumbs_up": 33,
+   "gain": 9,
    "kind": "request",
-   "age_days": 52.8,
-   "velocity": 0.44
+   "age_days": 60.0,
+   "velocity": 0.55
+  },
+  {
+   "repo": "anomalyco/opencode",
+   "number": 64073,
+   "title": "[FEATURE]:Restore Foreground Subagent Execution",
+   "url": "https://github.com/anomalyco/opencode/issues/64073",
+   "created_at": "2026-11-15T13:31:56Z",
+   "updated_at": "2026-12-09T00:44:41Z",
+   "labels": [
+    "type/feature",
+    "area/core",
+    "version/v2"
+   ],
+   "comments": 42,
+   "thumbs_up": 26,
+   "gain": 9,
+   "kind": "request",
+   "age_days": 29.1,
+   "velocity": 0.89
+  },
+  {
+   "repo": "openai/codex",
+   "number": 67293,
+   "title": "Let Codex agents read local videos directly with native video understanding, like view_image",
+   "url": "https://github.com/openai/codex/issues/67293",
+   "created_at": "2026-12-11T20:54:19Z",
+   "updated_at": "2026-12-11T20:56:41Z",
+   "labels": [
+    "enhancement",
+    "windows-os",
+    "TUI",
+    "CLI",
+    "app-server"
+   ],
+   "comments": 0,
+   "thumbs_up": 9,
+   "gain": 9,
+   "kind": "request",
+   "age_days": 2.8,
+   "velocity": 3.24
   },
   {
    "repo": "anthropics/claude-code",
-   "number": 42700,
-   "title": "TTS readback of responses + voice mode for Remote Control sessions",
-   "url": "https://github.com/anthropics/claude-code/issues/42700",
-   "created_at": "2026-04-02T17:36:22Z",
-   "updated_at": "2026-12-06T23:08:51Z",
+   "number": 112408,
+   "title": "[FEATURE] Report the resume command with OSC 7577 (Program Resume Protocol)",
+   "url": "https://github.com/anthropics/claude-code/issues/112408",
+   "created_at": "2026-11-26T05:31:53Z",
+   "updated_at": "2026-12-13T07:36:16Z",
    "labels": [
     "enhancement",
-    "area:tui",
-    "area:a11y"
+    "area:tui"
    ],
-   "comments": 49,
-   "thumbs_up": 87,
-   "gain": 9,
-   "kind": "request",
-   "age_days": 248.7,
-   "velocity": 0.35
-  },
-  {
-   "repo": "anomalyco/opencode",
-   "number": 63300,
-   "title": "[FEATURE]: GitHub Copilot Fusion support (Standard / High / Max tiers)",
-   "url": "https://github.com/anomalyco/opencode/issues/63300",
-   "created_at": "2026-11-11T12:10:18Z",
-   "updated_at": "2026-11-11T12:11:48Z",
-   "labels": [],
-   "comments": 1,
-   "thumbs_up": 21,
+   "comments": 5,
+   "thumbs_up": 34,
    "gain": 8,
    "kind": "request",
-   "age_days": 25.9,
-   "velocity": 0.81
+   "age_days": 18.4,
+   "velocity": 1.85
   },
   {
-   "repo": "anomalyco/opencode",
-   "number": 38528,
-   "title": "V2: port LSP and formatter services",
-   "url": "https://github.com/anomalyco/opencode/issues/38528",
-   "created_at": "2026-07-23T16:01:40Z",
-   "updated_at": "2026-11-13T12:11:17Z",
+   "repo": "anthropics/claude-code",
+   "number": 108890,
+   "title": "[FEATURE] Desktop app: two-way voice chat with any session of a project (the Codex app already offers this)",
+   "url": "https://github.com/anthropics/claude-code/issues/108890",
+   "created_at": "2026-11-10T21:03:27Z",
+   "updated_at": "2026-12-08T19:09:57Z",
    "labels": [
     "enhancement",
-    "core",
-    "2.0"
+    "area:desktop"
    ],
-   "comments": 13,
-   "thumbs_up": 60,
-   "gain": 6,
+   "comments": 8,
+   "thumbs_up": 28,
+   "gain": 7,
    "kind": "request",
-   "age_days": 136.7,
-   "velocity": 0.44
+   "age_days": 33.8,
+   "velocity": 0.83
   },
   {
-   "repo": "anomalyco/opencode",
-   "number": 61063,
-   "title": "[FEATURE]: tui: add a window tab scope that starts without restoring tabs",
-   "url": "https://github.com/anomalyco/opencode/issues/61063",
-   "created_at": "2026-11-01T14:31:04Z",
-   "updated_at": "2026-11-15T03:03:58Z",
-   "labels": [],
-   "comments": 4,
-   "thumbs_up": 6,
-   "gain": 6,
+   "repo": "openai/codex",
+   "number": 64667,
+   "title": "Support OSC 7577 so Codex CLI threads resume after a terminal restart",
+   "url": "https://github.com/openai/codex/issues/64667",
+   "created_at": "2026-11-30T03:18:21Z",
+   "updated_at": "2026-12-11T00:08:20Z",
+   "labels": [
+    "enhancement",
+    "TUI",
+    "CLI",
+    "session"
+   ],
+   "comments": 5,
+   "thumbs_up": 21,
+   "gain": 7,
    "kind": "request",
-   "age_days": 35.8,
-   "velocity": 0.17
+   "age_days": 14.5,
+   "velocity": 1.45
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 111520,
+   "title": "Hands-free voice conversation mode for Claude Code (like the Claude app's voice mode)",
+   "url": "https://github.com/anthropics/claude-code/issues/111520",
+   "created_at": "2026-11-21T12:14:30Z",
+   "updated_at": "2026-12-12T16:50:48Z",
+   "labels": [
+    "enhancement",
+    "area:cli"
+   ],
+   "comments": 15,
+   "thumbs_up": 14,
+   "gain": 7,
+   "kind": "request",
+   "age_days": 23.1,
+   "velocity": 0.61
   }
  ],
  "new_and_climbing": [
+  {
+   "repo": "openai/codex",
+   "number": 58530,
+   "title": "December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
+   "url": "https://github.com/openai/codex/issues/58530",
+   "created_at": "2026-10-31T10:17:51Z",
+   "updated_at": "2026-12-14T15:02:15Z",
+   "labels": [
+    "enhancement",
+    "rate-limits"
+   ],
+   "comments": 126,
+   "thumbs_up": 156,
+   "gain": 22,
+   "kind": "request",
+   "age_days": 44.2,
+   "velocity": 3.53
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 114337,
+   "title": "Claude in Chrome: please confirm whether blocking Amazon sites (kdp.amazon.com, amazon.com) is intended, and document it",
+   "url": "https://github.com/anthropics/claude-code/issues/114337",
+   "created_at": "2026-12-06T05:34:10Z",
+   "updated_at": "2026-12-09T19:51:35Z",
+   "labels": [
+    "duplicate",
+    "area:chrome"
+   ],
+   "comments": 11,
+   "thumbs_up": 29,
+   "gain": 16,
+   "kind": "unlabeled",
+   "age_days": 8.4,
+   "velocity": 3.44
+  },
+  {
+   "repo": "openai/codex",
+   "number": 67293,
+   "title": "Let Codex agents read local videos directly with native video understanding, like view_image",
+   "url": "https://github.com/openai/codex/issues/67293",
+   "created_at": "2026-12-11T20:54:19Z",
+   "updated_at": "2026-12-11T20:56:41Z",
+   "labels": [
+    "enhancement",
+    "windows-os",
+    "TUI",
+    "CLI",
+    "app-server"
+   ],
+   "comments": 0,
+   "thumbs_up": 9,
+   "gain": 9,
+   "kind": "request",
+   "age_days": 2.8,
+   "velocity": 3.24
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 115157,
+   "title": "[FEATURE] VS Code new look: keep the prompt cache countdown visible (or add a setting)",
+   "url": "https://github.com/anthropics/claude-code/issues/115157",
+   "created_at": "2026-12-08T12:55:31Z",
+   "updated_at": "2026-12-14T08:46:06Z",
+   "labels": [
+    "enhancement",
+    "platform:windows",
+    "platform:vscode",
+    "area:vscode"
+   ],
+   "comments": 2,
+   "thumbs_up": 19,
+   "gain": 19,
+   "kind": "request",
+   "age_days": 6.1,
+   "velocity": 3.11
+  },
   {
    "repo": "anthropics/claude-code",
    "number": 114452,
@@ -292,47 +377,11 @@
     "area:chrome"
    ],
    "comments": 2,
-   "thumbs_up": 13,
-   "gain": 13,
+   "thumbs_up": 19,
+   "gain": 6,
    "kind": "request",
-   "age_days": 1.0,
-   "velocity": 13.0
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 114337,
-   "title": "Claude in Chrome: please confirm whether blocking Amazon sites (kdp.amazon.com, amazon.com) is intended, and document it",
-   "url": "https://github.com/anthropics/claude-code/issues/114337",
-   "created_at": "2026-12-06T05:34:10Z",
-   "updated_at": "2026-12-06T22:51:22Z",
-   "labels": [
-    "duplicate",
-    "area:chrome"
-   ],
-   "comments": 8,
-   "thumbs_up": 12,
-   "gain": 12,
-   "kind": "unlabeled",
-   "age_days": 1.2,
-   "velocity": 10.2
-  },
-  {
-   "repo": "openai/codex",
-   "number": 58530,
-   "title": "December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
-   "url": "https://github.com/openai/codex/issues/58530",
-   "created_at": "2026-10-31T10:17:51Z",
-   "updated_at": "2026-12-07T08:48:51Z",
-   "labels": [
-    "enhancement",
-    "rate-limits"
-   ],
-   "comments": 103,
-   "thumbs_up": 131,
-   "gain": 34,
-   "kind": "request",
-   "age_days": 37.0,
-   "velocity": 3.54
+   "age_days": 7.9,
+   "velocity": 2.41
   },
   {
    "repo": "anthropics/claude-code",
@@ -340,37 +389,34 @@
    "title": "[FEATURE] Report the resume command with OSC 7577 (Program Resume Protocol)",
    "url": "https://github.com/anthropics/claude-code/issues/112408",
    "created_at": "2026-11-26T05:31:53Z",
-   "updated_at": "2026-12-05T16:42:43Z",
+   "updated_at": "2026-12-13T07:36:16Z",
    "labels": [
     "enhancement",
     "area:tui"
    ],
-   "comments": 3,
-   "thumbs_up": 26,
-   "gain": 17,
+   "comments": 5,
+   "thumbs_up": 34,
+   "gain": 8,
    "kind": "request",
-   "age_days": 11.2,
-   "velocity": 2.33
+   "age_days": 18.4,
+   "velocity": 1.85
   },
   {
    "repo": "anthropics/claude-code",
-   "number": 102264,
-   "title": "[FEATURE] Bring back the usage stats panel on the Desktop new session screen",
-   "url": "https://github.com/anthropics/claude-code/issues/102264",
-   "created_at": "2026-10-15T03:30:00Z",
-   "updated_at": "2026-11-29T14:34:17Z",
+   "number": 113167,
+   "title": "Voice mode missing in Projects after upgrading a claude.ai project",
+   "url": "https://github.com/anthropics/claude-code/issues/113167",
+   "created_at": "2026-11-30T19:48:55Z",
+   "updated_at": "2026-12-10T21:34:50Z",
    "labels": [
-    "enhancement",
-    "platform:windows",
-    "area:ui",
-    "area:desktop"
+    "invalid"
    ],
    "comments": 5,
-   "thumbs_up": 112,
-   "gain": 3,
-   "kind": "request",
-   "age_days": 53.3,
-   "velocity": 2.1
+   "thumbs_up": 22,
+   "gain": 15,
+   "kind": "unlabeled",
+   "age_days": 13.8,
+   "velocity": 1.59
   },
   {
    "repo": "openai/codex",
@@ -378,19 +424,19 @@
    "title": "Support OSC 7577 so Codex CLI threads resume after a terminal restart",
    "url": "https://github.com/openai/codex/issues/64667",
    "created_at": "2026-11-30T03:18:21Z",
-   "updated_at": "2026-12-06T16:33:42Z",
+   "updated_at": "2026-12-11T00:08:20Z",
    "labels": [
     "enhancement",
     "TUI",
     "CLI",
     "session"
    ],
-   "comments": 2,
-   "thumbs_up": 14,
-   "gain": 14,
+   "comments": 5,
+   "thumbs_up": 21,
+   "gain": 7,
    "kind": "request",
-   "age_days": 7.3,
-   "velocity": 1.93
+   "age_days": 14.5,
+   "velocity": 1.45
   },
   {
    "repo": "anomalyco/opencode",
@@ -405,11 +451,11 @@
     "version/v2"
    ],
    "comments": 4,
-   "thumbs_up": 22,
-   "gain": 18,
+   "thumbs_up": 25,
+   "gain": 3,
    "kind": "request",
-   "age_days": 15.7,
-   "velocity": 1.4
+   "age_days": 23.0,
+   "velocity": 1.09
   },
   {
    "repo": "anthropics/claude-code",
@@ -423,99 +469,11 @@
     "area:agent-sdk"
    ],
    "comments": 7,
-   "thumbs_up": 29,
-   "gain": 5,
+   "thumbs_up": 32,
+   "gain": 3,
    "kind": "request",
-   "age_days": 23.6,
-   "velocity": 1.23
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 102273,
-   "title": "[FEATURE] Desktop app (Code tab): end-of-turn \"next-step\" box with 1-2 answer buttons gets in the way of real discussion",
-   "url": "https://github.com/anthropics/claude-code/issues/102273",
-   "created_at": "2026-10-15T04:20:17Z",
-   "updated_at": "2026-10-27T23:07:55Z",
-   "labels": [
-    "enhancement",
-    "area:ui",
-    "area:desktop"
-   ],
-   "comments": 24,
-   "thumbs_up": 58,
-   "gain": 0,
-   "kind": "request",
-   "age_days": 53.2,
-   "velocity": 1.09
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 112120,
-   "title": "[FEATURE] Capture out-of-scope findings as follow-ups, and stop at the goal instead of asking \"should I also fix…?\"",
-   "url": "https://github.com/anthropics/claude-code/issues/112120",
-   "created_at": "2026-11-25T05:08:22Z",
-   "updated_at": "2026-12-03T19:59:58Z",
-   "labels": [
-    "enhancement",
-    "area:tui"
-   ],
-   "comments": 8,
-   "thumbs_up": 11,
-   "gain": 0,
-   "kind": "request",
-   "age_days": 12.2,
-   "velocity": 0.9
-  },
-  {
-   "repo": "openai/codex",
-   "number": 58529,
-   "title": "[macOS] Preserve independent ChatGPT and Codex windows after Classic retirement",
-   "url": "https://github.com/openai/codex/issues/58529",
-   "created_at": "2026-10-31T10:11:07Z",
-   "updated_at": "2026-11-24T12:33:41Z",
-   "labels": [
-    "enhancement",
-    "app"
-   ],
-   "comments": 7,
-   "thumbs_up": 30,
-   "gain": 2,
-   "kind": "request",
-   "age_days": 37.0,
-   "velocity": 0.81
-  },
-  {
-   "repo": "anomalyco/opencode",
-   "number": 63300,
-   "title": "[FEATURE]: GitHub Copilot Fusion support (Standard / High / Max tiers)",
-   "url": "https://github.com/anomalyco/opencode/issues/63300",
-   "created_at": "2026-11-11T12:10:18Z",
-   "updated_at": "2026-11-11T12:11:48Z",
-   "labels": [],
-   "comments": 1,
-   "thumbs_up": 21,
-   "gain": 8,
-   "kind": "request",
-   "age_days": 25.9,
-   "velocity": 0.81
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 108890,
-   "title": "[FEATURE] Desktop app: two-way voice chat with any session of a project (the Codex app already offers this)",
-   "url": "https://github.com/anthropics/claude-code/issues/108890",
-   "created_at": "2026-11-10T21:03:27Z",
-   "updated_at": "2026-11-30T07:27:55Z",
-   "labels": [
-    "enhancement",
-    "area:desktop"
-   ],
-   "comments": 7,
-   "thumbs_up": 21,
-   "gain": 5,
-   "kind": "request",
-   "age_days": 26.5,
-   "velocity": 0.79
+   "age_days": 30.8,
+   "velocity": 1.04
   },
   {
    "repo": "anomalyco/opencode",
@@ -523,18 +481,55 @@
    "title": "[FEATURE]:Restore Foreground Subagent Execution",
    "url": "https://github.com/anomalyco/opencode/issues/64073",
    "created_at": "2026-11-15T13:31:56Z",
-   "updated_at": "2026-12-07T05:04:43Z",
+   "updated_at": "2026-12-09T00:44:41Z",
    "labels": [
     "type/feature",
     "area/core",
     "version/v2"
    ],
-   "comments": 41,
-   "thumbs_up": 17,
-   "gain": 3,
+   "comments": 42,
+   "thumbs_up": 26,
+   "gain": 9,
    "kind": "request",
-   "age_days": 21.8,
-   "velocity": 0.78
+   "age_days": 29.1,
+   "velocity": 0.89
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 108890,
+   "title": "[FEATURE] Desktop app: two-way voice chat with any session of a project (the Codex app already offers this)",
+   "url": "https://github.com/anthropics/claude-code/issues/108890",
+   "created_at": "2026-11-10T21:03:27Z",
+   "updated_at": "2026-12-08T19:09:57Z",
+   "labels": [
+    "enhancement",
+    "area:desktop"
+   ],
+   "comments": 8,
+   "thumbs_up": 28,
+   "gain": 7,
+   "kind": "request",
+   "age_days": 33.8,
+   "velocity": 0.83
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 113722,
+   "title": "[Feature Request] Add file_path and out_dir options to claude-artifacts db_ tools",
+   "url": "https://github.com/anthropics/claude-code/issues/113722",
+   "created_at": "2026-12-03T10:29:13Z",
+   "updated_at": "2026-12-11T13:21:34Z",
+   "labels": [
+    "enhancement",
+    "platform:macos",
+    "area:tools"
+   ],
+   "comments": 2,
+   "thumbs_up": 9,
+   "gain": 4,
+   "kind": "request",
+   "age_days": 11.2,
+   "velocity": 0.8
   },
   {
    "repo": "anthropics/claude-code",
@@ -542,7 +537,7 @@
    "title": "[FEATURE] Approve VS Code's Agents window to use an existing claude.ai login (claude login / macOS Keychain)",
    "url": "https://github.com/anthropics/claude-code/issues/104837",
    "created_at": "2026-10-24T14:40:03Z",
-   "updated_at": "2026-10-24T14:41:17Z",
+   "updated_at": "2026-12-07T20:16:28Z",
    "labels": [
     "enhancement",
     "platform:macos",
@@ -550,12 +545,29 @@
     "platform:vscode",
     "area:agent-sdk"
    ],
-   "comments": 0,
-   "thumbs_up": 34,
-   "gain": 3,
+   "comments": 1,
+   "thumbs_up": 39,
+   "gain": 5,
    "kind": "request",
-   "age_days": 43.8,
-   "velocity": 0.78
+   "age_days": 51.0,
+   "velocity": 0.76
+  },
+  {
+   "repo": "anomalyco/opencode",
+   "number": 63300,
+   "title": "[FEATURE]: GitHub Copilot Fusion support (Standard / High / Max tiers)",
+   "url": "https://github.com/anomalyco/opencode/issues/63300",
+   "created_at": "2026-11-11T12:10:18Z",
+   "updated_at": "2026-12-14T07:27:51Z",
+   "labels": [
+    "type/feature"
+   ],
+   "comments": 1,
+   "thumbs_up": 25,
+   "gain": 4,
+   "kind": "request",
+   "age_days": 33.1,
+   "velocity": 0.75
   }
  ],
  "fastest_rising_bugs": [
@@ -565,40 +577,40 @@
    "title": "[BUG] Claude in Chrome blocks all of amazon.com (Amazon Ads, KDP reports, product pages) with \"not allowed due to safety restrictions\" since 2026-12-05 — worked through 2026-12-04",
    "url": "https://github.com/anthropics/claude-code/issues/114233",
    "created_at": "2026-12-05T15:55:30Z",
-   "updated_at": "2026-12-07T09:03:15Z",
+   "updated_at": "2026-12-14T15:20:01Z",
    "labels": [
     "bug",
     "platform:macos",
     "regression",
     "area:chrome"
    ],
-   "comments": 164,
-   "thumbs_up": 188,
-   "gain": 188,
+   "comments": 241,
+   "thumbs_up": 333,
+   "gain": 139,
    "kind": "bug",
-   "age_days": 1.7,
-   "velocity": 107.75
+   "age_days": 9.0,
+   "velocity": 37.05
   },
   {
-   "repo": "anthropics/claude-code",
-   "number": 114273,
-   "title": "[BUG] [Claude in Chrome] amazon.com blocked with \"not allowed due to safety restrictions\" since 2026-12-05 — worked 2026-12-04",
-   "url": "https://github.com/anthropics/claude-code/issues/114273",
-   "created_at": "2026-12-05T20:02:02Z",
-   "updated_at": "2026-12-07T04:49:56Z",
+   "repo": "openai/codex",
+   "number": 66659,
+   "title": "[macOS][Dots] Local Codex project and thread operations fail with MCP -32000",
+   "url": "https://github.com/openai/codex/issues/66659",
+   "created_at": "2026-12-09T14:46:06Z",
+   "updated_at": "2026-12-14T02:29:37Z",
    "labels": [
     "bug",
-    "has repro",
-    "platform:macos",
-    "regression",
-    "area:chrome"
+    "mcp",
+    "app",
+    "app-server",
+    "dots"
    ],
-   "comments": 18,
-   "thumbs_up": 29,
-   "gain": 29,
+   "comments": 57,
+   "thumbs_up": 24,
+   "gain": 24,
    "kind": "bug",
-   "age_days": 1.6,
-   "velocity": 18.43
+   "age_days": 5.0,
+   "velocity": 4.77
   },
   {
    "repo": "openai/codex",
@@ -606,77 +618,19 @@
    "title": "CLI: local file links open in the sidebar viewer instead of the OS default app, and file_opener has no effect",
    "url": "https://github.com/openai/codex/issues/62732",
    "created_at": "2026-11-20T11:00:31Z",
-   "updated_at": "2026-12-06T18:19:33Z",
+   "updated_at": "2026-12-14T03:49:04Z",
    "labels": [
     "bug",
     "TUI",
     "CLI",
     "config"
    ],
-   "comments": 16,
-   "thumbs_up": 34,
-   "gain": 20,
+   "comments": 24,
+   "thumbs_up": 55,
+   "gain": 21,
    "kind": "bug",
-   "age_days": 16.9,
-   "velocity": 2.01
-  },
-  {
-   "repo": "openai/codex",
-   "number": 62195,
-   "title": "GPT-6.2 SOL: regression in instruction following, initiative, and task completion compared with GPT-6.1 SOL",
-   "url": "https://github.com/openai/codex/issues/62195",
-   "created_at": "2026-11-18T05:32:18Z",
-   "updated_at": "2026-12-07T08:57:14Z",
-   "labels": [
-    "bug",
-    "model-behavior",
-    "computer-use"
-   ],
-   "comments": 13,
-   "thumbs_up": 33,
-   "gain": 12,
-   "kind": "bug",
-   "age_days": 19.2,
-   "velocity": 1.72
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 107892,
-   "title": "[Web] PR body gets a \"Generated by Claude Code\" footer although attribution.pr is empty",
-   "url": "https://github.com/anthropics/claude-code/issues/107892",
-   "created_at": "2026-11-06T10:35:04Z",
-   "updated_at": "2026-12-04T14:55:34Z",
-   "labels": [
-    "bug",
-    "area:claude-code-web",
-    "platform:web"
-   ],
-   "comments": 8,
-   "thumbs_up": 18,
-   "gain": 11,
-   "kind": "bug",
-   "age_days": 31.0,
-   "velocity": 0.58
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "number": 114246,
-   "title": "[Claude in Chrome] All of amazon.com (incl. AWS Console) blocked with \"This site is not allowed due to safety restrictions\" — approved sites / Always allow don't override",
-   "url": "https://github.com/anthropics/claude-code/issues/114246",
-   "created_at": "2026-12-05T17:09:30Z",
-   "updated_at": "2026-12-07T02:10:10Z",
-   "labels": [
-    "bug",
-    "platform:windows",
-    "regression",
-    "area:chrome"
-   ],
-   "comments": 12,
-   "thumbs_up": 11,
-   "gain": 11,
-   "kind": "bug",
-   "age_days": 1.7,
-   "velocity": 6.5
+   "age_days": 24.2,
+   "velocity": 2.27
   },
   {
    "repo": "anthropics/claude-code",
@@ -684,7 +638,7 @@
    "title": "[Desktop] Activity panel no longer stays pinned with a split pane open",
    "url": "https://github.com/anthropics/claude-code/issues/111239",
    "created_at": "2026-11-19T21:26:32Z",
-   "updated_at": "2026-12-05T22:00:17Z",
+   "updated_at": "2026-12-13T16:08:32Z",
    "labels": [
     "bug",
     "has repro",
@@ -692,242 +646,304 @@
     "regression",
     "area:desktop"
    ],
-   "comments": 7,
-   "thumbs_up": 17,
-   "gain": 10,
+   "comments": 14,
+   "thumbs_up": 29,
+   "gain": 12,
    "kind": "bug",
-   "age_days": 17.5,
-   "velocity": 0.97
+   "age_days": 24.8,
+   "velocity": 1.17
   },
   {
    "repo": "anthropics/claude-code",
-   "number": 114393,
-   "title": "[BUG] Claude in Chrome blocks amazon.com, Seller Central and Vendor Central: \"This site is not allowed due to safety restrictions\" (regression since 2026-12-05)",
-   "url": "https://github.com/anthropics/claude-code/issues/114393",
-   "created_at": "2026-12-06T11:56:43Z",
-   "updated_at": "2026-12-07T09:30:57Z",
+   "number": 115747,
+   "title": "[BUG] Desktop app: some sessions drop OTEL_RESOURCE_ATTRIBUTES from server-managed settings",
+   "url": "https://github.com/anthropics/claude-code/issues/115747",
+   "created_at": "2026-12-09T10:35:09Z",
+   "updated_at": "2026-12-11T12:02:41Z",
    "labels": [
     "bug",
-    "platform:windows",
-    "regression",
-    "area:chrome"
+    "has repro",
+    "platform:macos",
+    "area:desktop"
    ],
-   "comments": 14,
-   "thumbs_up": 10,
-   "gain": 10,
+   "comments": 2,
+   "thumbs_up": 12,
+   "gain": 12,
    "kind": "bug",
-   "age_days": 1.0,
-   "velocity": 10.0
+   "age_days": 5.2,
+   "velocity": 2.3
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 115748,
+   "title": "[BUG] Desktop app: new sessions do not pick up changed server-managed settings until a full app restart",
+   "url": "https://github.com/anthropics/claude-code/issues/115748",
+   "created_at": "2026-12-09T10:35:11Z",
+   "updated_at": "2026-12-11T12:00:52Z",
+   "labels": [
+    "bug",
+    "platform:macos",
+    "area:desktop"
+   ],
+   "comments": 0,
+   "thumbs_up": 12,
+   "gain": 12,
+   "kind": "bug",
+   "age_days": 5.2,
+   "velocity": 2.3
   },
   {
    "repo": "openai/codex",
-   "number": 62673,
-   "title": "[Windows][Dots] Cloud computer entry missing from Dot profile after desktop app update",
-   "url": "https://github.com/openai/codex/issues/62673",
-   "created_at": "2026-11-20T05:16:10Z",
-   "updated_at": "2026-12-06T15:24:15Z",
+   "number": 67327,
+   "title": "[Windows][WSL] ChatGPT can keep an outdated WSL app-server after an update, hiding GPT-6.3 Astra",
+   "url": "https://github.com/openai/codex/issues/67327",
+   "created_at": "2026-12-12T00:19:31Z",
+   "updated_at": "2026-12-13T03:48:43Z",
    "labels": [
     "bug",
     "windows-os",
     "app",
-    "computer-use",
-    "dots"
+    "app-server"
    ],
-   "comments": 22,
-   "thumbs_up": 8,
-   "gain": 6,
+   "comments": 7,
+   "thumbs_up": 12,
+   "gain": 12,
    "kind": "bug",
-   "age_days": 17.2,
-   "velocity": 0.47
+   "age_days": 2.6,
+   "velocity": 4.55
   },
   {
    "repo": "openai/codex",
-   "number": 62943,
-   "title": "[Windows][ChatGPT Work] Nov 21 update regression: new conversations lose permission and execution-location selectors, and Max reasoning effort disappears",
-   "url": "https://github.com/openai/codex/issues/62943",
-   "created_at": "2026-11-21T10:31:49Z",
-   "updated_at": "2026-12-06T01:15:35Z",
+   "number": 67099,
+   "title": "ChatGPT projects and chats appear in the Codex sidebar on Windows",
+   "url": "https://github.com/openai/codex/issues/67099",
+   "created_at": "2026-12-11T07:57:08Z",
+   "updated_at": "2026-12-14T07:56:50Z",
    "labels": [
     "bug",
     "windows-os",
-    "sandbox",
     "app",
     "session"
    ],
-   "comments": 55,
-   "thumbs_up": 27,
-   "gain": 5,
+   "comments": 18,
+   "thumbs_up": 11,
+   "gain": 11,
    "kind": "bug",
-   "age_days": 16.0,
-   "velocity": 1.69
+   "age_days": 3.3,
+   "velocity": 3.31
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 115029,
+   "title": "[BUG] AskUserQuestion: 2.1.339 rejects any call with option previews in the terminal (InputValidationError) — no fallback, and printed context is hidden behind the dialog",
+   "url": "https://github.com/anthropics/claude-code/issues/115029",
+   "created_at": "2026-12-08T02:05:49Z",
+   "updated_at": "2026-12-14T14:43:34Z",
+   "labels": [
+    "bug",
+    "has repro",
+    "platform:windows",
+    "area:tui",
+    "area:tools",
+    "regression"
+   ],
+   "comments": 13,
+   "thumbs_up": 9,
+   "gain": 9,
+   "kind": "bug",
+   "age_days": 6.6,
+   "velocity": 1.37
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 116934,
+   "title": "[BUG] Since VS Code extension 2.1.346, tool results (Bash) are 3–7× larger and context grows ~2.4× faster per call; rolling back to 2.1.339 restores normal behaviour",
+   "url": "https://github.com/anthropics/claude-code/issues/116934",
+   "created_at": "2026-12-13T22:18:54Z",
+   "updated_at": "2026-12-13T22:19:46Z",
+   "labels": [
+    "bug",
+    "has repro",
+    "platform:windows",
+    "area:cost",
+    "area:tools",
+    "platform:vscode",
+    "regression"
+   ],
+   "comments": 0,
+   "thumbs_up": 8,
+   "gain": 8,
+   "kind": "bug",
+   "age_days": 1.0,
+   "velocity": 8.0
   }
  ],
  "coverage": [
   {
    "repo": "anthropics/claude-code",
    "window": "new",
-   "total": 9904,
+   "total": 7492,
    "fetched": 100,
    "cutoff": 8
   },
   {
    "repo": "anthropics/claude-code",
    "window": "mid",
-   "total": 4090,
+   "total": 3732,
    "fetched": 100,
    "cutoff": 71
   },
   {
    "repo": "anthropics/claude-code",
    "window": "top",
-   "total": 14156,
+   "total": 11401,
    "fetched": 100,
-   "cutoff": 79
+   "cutoff": 80
   },
   {
    "repo": "openai/codex",
    "window": "new",
-   "total": 10036,
+   "total": 9461,
    "fetched": 100,
    "cutoff": 7
   },
   {
    "repo": "openai/codex",
    "window": "mid",
-   "total": 19366,
+   "total": 21083,
    "fetched": 100,
-   "cutoff": 37
+   "cutoff": 40
   },
   {
    "repo": "openai/codex",
    "window": "top",
-   "total": 29524,
+   "total": 30676,
    "fetched": 100,
    "cutoff": 44
   },
   {
    "repo": "anomalyco/opencode",
    "window": "new",
-   "total": 2261,
+   "total": 2189,
    "fetched": 100,
-   "cutoff": 1
+   "cutoff": 2
   },
   {
    "repo": "anomalyco/opencode",
    "window": "mid",
-   "total": 698,
+   "total": 878,
    "fetched": 100,
-   "cutoff": 3
+   "cutoff": 4
   },
   {
    "repo": "anomalyco/opencode",
    "window": "top",
-   "total": 2959,
+   "total": 3067,
    "fetched": 100,
    "cutoff": 5
   },
   {
    "repo": "google-gemini/gemini-cli",
    "window": "new",
-   "total": 248,
+   "total": 268,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "google-gemini/gemini-cli",
    "window": "mid",
-   "total": 241,
+   "total": 233,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "google-gemini/gemini-cli",
    "window": "top",
-   "total": 519,
+   "total": 533,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "openclaw/openclaw",
    "window": "new",
-   "total": 3728,
+   "total": 4239,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "openclaw/openclaw",
    "window": "mid",
-   "total": 1818,
+   "total": 1959,
    "fetched": 100,
    "cutoff": 1
   },
   {
    "repo": "openclaw/openclaw",
    "window": "top",
-   "total": 5546,
+   "total": 6198,
    "fetched": 100,
    "cutoff": 1
   },
   {
    "repo": "NousResearch/hermes-agent",
    "window": "new",
-   "total": 7797,
+   "total": 7917,
    "fetched": 100,
    "cutoff": 1
   },
   {
    "repo": "NousResearch/hermes-agent",
    "window": "mid",
-   "total": 12417,
+   "total": 13233,
    "fetched": 100,
    "cutoff": 6
   },
   {
    "repo": "NousResearch/hermes-agent",
    "window": "top",
-   "total": 20214,
+   "total": 21150,
    "fetched": 100,
    "cutoff": 6
   },
   {
    "repo": "cline/cline",
    "window": "new",
-   "total": 264,
+   "total": 253,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "cline/cline",
    "window": "mid",
-   "total": 653,
+   "total": 667,
    "fetched": 100,
    "cutoff": 1
   },
   {
    "repo": "cline/cline",
    "window": "top",
-   "total": 935,
+   "total": 940,
    "fetched": 100,
    "cutoff": 1
   },
   {
    "repo": "aaif-goose/goose",
    "window": "new",
-   "total": 299,
+   "total": 310,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "aaif-goose/goose",
    "window": "mid",
-   "total": 159,
+   "total": 172,
    "fetched": 100,
    "cutoff": 0
   },
   {
    "repo": "aaif-goose/goose",
    "window": "top",
-   "total": 458,
+   "total": 482,
    "fetched": 100,
    "cutoff": 0
   }

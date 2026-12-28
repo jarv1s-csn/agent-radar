@@ -1,4 +1,4 @@
-# Agent 需求雷达 · Agent Demand Radar — 2026-12-21
+# Agent 需求雷达 · Agent Demand Radar — 2026-12-28
 
 扫描 8 个仓库的未关闭 issue。需求榜不含标为 bug 的 issue，bug 单独列在后面。  
 Open issues from 8 repositories. The demand lists leave out issues labeled as bugs; bugs get their own list below.
@@ -10,21 +10,21 @@ Open issues from 8 repositories. The demand lists leave out issues labeled as bu
 
 | # | Repo | Issue | 类型 Type | +👍 7d | 👍 | 天数 Age | Labels |
 | ---: | --- | --- | --- | ---: | ---: | ---: | --- |
-| 1 | openai/codex | [#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus](https://github.com/openai/codex/issues/58530) | 需求 Request | +102 | 256 | 51 | enhancement, rate-limits |
-| 2 | anthropics/claude-code | [#18435 [FEATURE] Add the ability to manage multiple Claude accounts within the Claude Desktop ap…](https://github.com/anthropics/claude-code/issues/18435) | 需求 Request | +43 | 1242 | 339 | enhancement, area:auth, area:desktop |
-| 3 | anthropics/claude-code | [#117799 [FEATURE] Setting to display raw Markdown instead of rendering it in the terminal](https://github.com/anthropics/claude-code/issues/117799) | 需求 Request | +40 | 40 | 5 | enhancement, area:tui, area:a11y |
-| 4 | anthropics/claude-code | [#117861 [BUG] First-run setup does not offer screen reader mode](https://github.com/anthropics/claude-code/issues/117861) | 需求 Request | +34 | 34 | 5 | enhancement, platform:linux, area:tui |
-| 5 | anomalyco/opencode | [#55446 desktop/web: group sidebar sessions by project like Codex Projects view](https://github.com/anomalyco/opencode/issues/55446) | 需求 Request | +33 | 57 | 68 | type/feature |
-| 6 | anthropics/claude-code | [#117467 [FEATURE] Bring back the always-visible context panel in the Desktop Code tab (removed in…](https://github.com/anthropics/claude-code/issues/117467) | 需求 Request | +27 | 27 | 6 | enhancement, user-experience, area:desktop |
-| 7 | openai/codex | [#62938 Stop the December shared ChatGPT/Codex limits: protect paying users and address rising us…](https://github.com/openai/codex/issues/62938) | 需求 Request | +23 | 29 | 30 | enhancement, rate-limits |
-| 8 | anthropics/claude-code | [#84862 [FEATURE] Passkey (WebAuthn) sign-in for Claude accounts, across every surface](https://github.com/anthropics/claude-code/issues/84862) | 需求 Request | +17 | 299 | 136 | enhancement, area:auth |
-| 9 | anthropics/claude-code | [#27302 [FEATURE] Support multiple Connector accounts (same connector, different accounts) in Cla…](https://github.com/anthropics/claude-code/issues/27302) | 需求 Request | +16 | 549 | 303 | enhancement, area:auth, area:mcp |
-| 10 | anthropics/claude-code | [#118732 [Feature Request] Reconsider Deprecation of /advisor Command](https://github.com/anthropics/claude-code/issues/118732) | 需求 Request | +16 | 16 | 2 | enhancement, platform:windows, area:cost |
-| 11 | anomalyco/opencode | [#72109 desktop: permission prompt hides "Allow once" behind a dropdown, steering users toward "A…](https://github.com/anomalyco/opencode/issues/72109) | 需求 Request | +16 | 16 | 4 | type/feature, area/desktop, version/v2 |
-| 12 | anthropics/claude-code | [#117146 [FEATURE] Desktop app: Context card moved out of the right-hand panel (server flag swaps …](https://github.com/anthropics/claude-code/issues/117146) | 需求 Request | +15 | 15 | 7 | enhancement, platform:windows, area:desktop |
-| 13 | openai/codex | [#68349 Bring Skydive to Linux](https://github.com/openai/codex/issues/68349) | 需求 Request | +13 | 13 | 5 | enhancement, app, Linux |
-| 14 | anthropics/claude-code | [#115844 Hands-free voice mode for Claude Code / Remote Control sessions on mobile](https://github.com/anthropics/claude-code/issues/115844) | 需求 Request | +12 | 14 | 12 | enhancement, platform:android, platform:ios |
-| 15 | anthropics/claude-code | [#116869 [FEATURE]](https://github.com/anthropics/claude-code/issues/116869) | 需求 Request | +12 | 12 | 8 | enhancement, platform:windows, area:desktop |
+| 1 | anthropics/claude-code | [#18435 [FEATURE] Add the ability to manage multiple Claude accounts within the Claude Desktop ap…](https://github.com/anthropics/claude-code/issues/18435) | 需求 Request | +32 | 1274 | 346 | enhancement, area:auth, area:desktop |
+| 2 | openai/codex | [#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus](https://github.com/openai/codex/issues/58530) | 需求 Request | +17 | 273 | 58 | enhancement, rate-limits |
+| 3 | anthropics/claude-code | [#118428 [Feature Request] Add setting to persist default voice for /voice call](https://github.com/anthropics/claude-code/issues/118428) | 需求 Request | +17 | 26 | 10 | enhancement, platform:macos, area:tui |
+| 4 | anomalyco/opencode | [#72109 desktop: permission prompt hides "Allow once" behind a dropdown, steering users toward "A…](https://github.com/anomalyco/opencode/issues/72109) | 需求 Request | +16 | 32 | 11 | type/feature, area/desktop, version/v2 |
+| 5 | openai/codex | [#68349 Bring Skydive to Linux](https://github.com/openai/codex/issues/68349) | 需求 Request | +15 | 28 | 12 | enhancement, app, Linux |
+| 6 | anthropics/claude-code | [#118732 [Feature Request] Reconsider Deprecation of /advisor Command](https://github.com/anthropics/claude-code/issues/118732) | 需求 Request | +12 | 28 | 9 | enhancement, platform:windows, area:cost |
+| 7 | anthropics/claude-code | [#31005 Support for AGENTS.md and .agents/skills/, the community has been asking since August 2025](https://github.com/anthropics/claude-code/issues/31005) | 需求 Request | +9 | 553 | 298 | duplicate, enhancement, area:core |
+| 8 | anthropics/claude-code | [#84862 [FEATURE] Passkey (WebAuthn) sign-in for Claude accounts, across every surface](https://github.com/anthropics/claude-code/issues/84862) | 需求 Request | +9 | 308 | 143 | enhancement, area:auth |
+| 9 | anthropics/claude-code | [#112408 [FEATURE] Report the resume command with OSC 7577 (Program Resume Protocol)](https://github.com/anthropics/claude-code/issues/112408) | 需求 Request | +9 | 53 | 32 | enhancement, area:tui |
+| 10 | anthropics/claude-code | [#114337 Claude in Chrome: please confirm whether blocking Amazon sites (kdp.amazon.com, amazon.co…](https://github.com/anthropics/claude-code/issues/114337) | 未分类 Unlabeled | +9 | 40 | 22 | duplicate, area:chrome |
+| 11 | anthropics/claude-code | [#27302 [FEATURE] Support multiple Connector accounts (same connector, different accounts) in Cla…](https://github.com/anthropics/claude-code/issues/27302) | 需求 Request | +8 | 557 | 310 | enhancement, area:auth, area:mcp |
+| 12 | anthropics/claude-code | [#117616 [FEATURE] Voice conversation mode (Claude listens and speaks) for Remote Control sessions…](https://github.com/anthropics/claude-code/issues/117616) | 需求 Request | +8 | 15 | 12 | enhancement, platform:ios |
+| 13 | anthropics/claude-code | [#42700 TTS readback of responses + voice mode for Remote Control sessions](https://github.com/anthropics/claude-code/issues/42700) | 需求 Request | +7 | 111 | 270 | enhancement, area:tui, area:a11y |
+| 14 | openai/codex | [#68062 Let Codex delegate desktop UI tasks to Skydive](https://github.com/openai/codex/issues/68062) | 需求 Request | +7 | 9 | 13 | enhancement, app, computer-use |
+| 15 | anomalyco/opencode | [#37564 [FEATURE]: "Auto mode" LLM model classifier auto-approval for permissions](https://github.com/anomalyco/opencode/issues/37564) | 需求 Request | +6 | 74 | 163 | type/feature |
 
 ## 新冒头 · New and climbing (last 60 days)
 
@@ -33,21 +33,21 @@ Ranked by 👍 per day since the issue was opened.
 
 | # | Repo | Issue | 类型 Type | 👍 | 👍/天 per day | +👍 7d | 天数 Age | Labels |
 | ---: | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| 1 | anthropics/claude-code | [#118732 [Feature Request] Reconsider Deprecation of /advisor Command](https://github.com/anthropics/claude-code/issues/118732) | 需求 Request | 16 | 8.7 | +16 | 2 | enhancement, platform:windows, area:cost |
-| 2 | anthropics/claude-code | [#117799 [FEATURE] Setting to display raw Markdown instead of rendering it in the terminal](https://github.com/anthropics/claude-code/issues/117799) | 需求 Request | 40 | 8.2 | +40 | 5 | enhancement, area:tui, area:a11y |
-| 3 | anthropics/claude-code | [#117861 [BUG] First-run setup does not offer screen reader mode](https://github.com/anthropics/claude-code/issues/117861) | 需求 Request | 34 | 7.1 | +34 | 5 | enhancement, platform:linux, area:tui |
-| 4 | openai/codex | [#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus](https://github.com/openai/codex/issues/58530) | 需求 Request | 256 | 5.0 | +102 | 51 | enhancement, rate-limits |
-| 5 | anthropics/claude-code | [#117467 [FEATURE] Bring back the always-visible context panel in the Desktop Code tab (removed in…](https://github.com/anthropics/claude-code/issues/117467) | 需求 Request | 27 | 4.6 | +27 | 6 | enhancement, user-experience, area:desktop |
-| 6 | anomalyco/opencode | [#72109 desktop: permission prompt hides "Allow once" behind a dropdown, steering users toward "A…](https://github.com/anomalyco/opencode/issues/72109) | 需求 Request | 16 | 4.2 | +16 | 4 | type/feature, area/desktop, version/v2 |
-| 7 | anthropics/claude-code | [#118428 [Feature Request] Add setting to persist default voice for /voice call](https://github.com/anthropics/claude-code/issues/118428) | 需求 Request | 9 | 3.1 | +9 | 3 | enhancement, platform:macos, area:tui |
-| 8 | anthropics/claude-code | [#118323 [FEATURE] Opt-in setting: make /clear also clear the terminal screen and scrollback (like…](https://github.com/anthropics/claude-code/issues/118323) | 需求 Request | 9 | 2.7 | +9 | 3 | enhancement, platform:macos, area:tui |
-| 9 | openai/codex | [#68349 Bring Skydive to Linux](https://github.com/openai/codex/issues/68349) | 需求 Request | 13 | 2.4 | +13 | 5 | enhancement, app, Linux |
-| 10 | anthropics/claude-code | [#117146 [FEATURE] Desktop app: Context card moved out of the right-hand panel (server flag swaps …](https://github.com/anthropics/claude-code/issues/117146) | 需求 Request | 15 | 2.3 | +15 | 7 | enhancement, platform:windows, area:desktop |
-| 11 | anthropics/claude-code | [#114337 Claude in Chrome: please confirm whether blocking Amazon sites (kdp.amazon.com, amazon.co…](https://github.com/anthropics/claude-code/issues/114337) | 未分类 Unlabeled | 31 | 2.1 | +3 | 15 | duplicate, area:chrome |
-| 12 | anthropics/claude-code | [#117874 [FEATURE] Let a mod add the user's message to a running turn, with a delivery receipt](https://github.com/anthropics/claude-code/issues/117874) | 需求 Request | 9 | 1.9 | +9 | 5 | enhancement, platform:linux, area:plugins |
-| 13 | anthropics/claude-code | [#112408 [FEATURE] Report the resume command with OSC 7577 (Program Resume Protocol)](https://github.com/anthropics/claude-code/issues/112408) | 需求 Request | 44 | 1.8 | +11 | 25 | enhancement, area:tui |
-| 14 | anomalyco/opencode | [#72233 [FEATURE]: Desktop: restore automatic grouping by server in the sidebar and vertical tabs](https://github.com/anomalyco/opencode/issues/72233) | 需求 Request | 6 | 1.6 | +6 | 4 | type/feature, area/desktop, version/v2 |
-| 15 | anthropics/claude-code | [#116869 [FEATURE]](https://github.com/anthropics/claude-code/issues/116869) | 需求 Request | 12 | 1.6 | +12 | 8 | enhancement, platform:windows, area:desktop |
+| 1 | openai/codex | [#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus](https://github.com/openai/codex/issues/58530) | 需求 Request | 273 | 4.7 | +17 | 58 | enhancement, rate-limits |
+| 2 | anthropics/claude-code | [#117799 [FEATURE] Setting to display raw Markdown instead of rendering it in the terminal](https://github.com/anthropics/claude-code/issues/117799) | 需求 Request | 40 | 3.4 | +0 | 12 | enhancement, area:tui, area:a11y |
+| 3 | anthropics/claude-code | [#118732 [Feature Request] Reconsider Deprecation of /advisor Command](https://github.com/anthropics/claude-code/issues/118732) | 需求 Request | 28 | 3.2 | +12 | 9 | enhancement, platform:windows, area:cost |
+| 4 | anomalyco/opencode | [#72109 desktop: permission prompt hides "Allow once" behind a dropdown, steering users toward "A…](https://github.com/anomalyco/opencode/issues/72109) | 需求 Request | 32 | 2.9 | +16 | 11 | type/feature, area/desktop, version/v2 |
+| 5 | anthropics/claude-code | [#117861 [BUG] First-run setup does not offer screen reader mode](https://github.com/anthropics/claude-code/issues/117861) | 需求 Request | 34 | 2.9 | +0 | 12 | enhancement, platform:linux, area:tui |
+| 6 | anthropics/claude-code | [#118428 [Feature Request] Add setting to persist default voice for /voice call](https://github.com/anthropics/claude-code/issues/118428) | 需求 Request | 26 | 2.6 | +17 | 10 | enhancement, platform:macos, area:tui |
+| 7 | anthropics/claude-code | [#117467 [FEATURE] Bring back the always-visible context panel in the Desktop Code tab (removed in…](https://github.com/anthropics/claude-code/issues/117467) | 需求 Request | 31 | 2.4 | +4 | 13 | enhancement, user-experience, area:desktop |
+| 8 | openai/codex | [#68349 Bring Skydive to Linux](https://github.com/openai/codex/issues/68349) | 需求 Request | 28 | 2.3 | +15 | 12 | enhancement, app, Linux |
+| 9 | anthropics/claude-code | [#114337 Claude in Chrome: please confirm whether blocking Amazon sites (kdp.amazon.com, amazon.co…](https://github.com/anthropics/claude-code/issues/114337) | 未分类 Unlabeled | 40 | 1.8 | +9 | 22 | duplicate, area:chrome |
+| 10 | anthropics/claude-code | [#112408 [FEATURE] Report the resume command with OSC 7577 (Program Resume Protocol)](https://github.com/anthropics/claude-code/issues/112408) | 需求 Request | 53 | 1.7 | +9 | 32 | enhancement, area:tui |
+| 11 | anthropics/claude-code | [#117146 [FEATURE] Desktop app: Context card moved out of the right-hand panel (server flag swaps …](https://github.com/anthropics/claude-code/issues/117146) | 需求 Request | 19 | 1.4 | +4 | 14 | enhancement, platform:windows, area:desktop |
+| 12 | anthropics/claude-code | [#118718 [DOCS] Advisor deprecation notice: reason, turn-off date, and successor?](https://github.com/anthropics/claude-code/issues/118718) | 需求 Request | 11 | 1.2 | +6 | 9 | documentation, enhancement, area:docs |
+| 13 | openai/codex | [#67707 [Regression] Preserve legacy Goal mode for models that do not support Persistent](https://github.com/openai/codex/issues/67707) | 需求 Request | 18 | 1.2 | +6 | 15 | enhancement, TUI, CLI |
+| 14 | anthropics/claude-code | [#117616 [FEATURE] Voice conversation mode (Claude listens and speaks) for Remote Control sessions…](https://github.com/anthropics/claude-code/issues/117616) | 需求 Request | 15 | 1.2 | +8 | 12 | enhancement, platform:ios |
+| 15 | NousResearch/hermes-agent | [#175420 [Feature]: Hermes Mobile source code](https://github.com/NousResearch/hermes-agent/issues/175420) | 需求 Request | 5 | 1.1 | +5 | 4 | type/feature, P3 |
 
 ## Bug 涨幅 · Fastest-rising bugs
 
@@ -56,16 +56,16 @@ Bugs are rarely fixable from outside the product; listed for reference.
 
 | # | Repo | Issue | 类型 Type | +👍 7d | 👍 | 天数 Age | Labels |
 | ---: | --- | --- | --- | ---: | ---: | ---: | --- |
-| 1 | openai/codex | [#68137 Codex weekly usage after Chat/Work merge: 51% fewer tokens at 12% used despite lower Max …](https://github.com/openai/codex/issues/68137) | Bug | +89 | 89 | 6 | bug, rate-limits, CLI |
-| 2 | anthropics/claude-code | [#116934 [BUG] Since VS Code extension 2.1.346, tool results (Bash) are 3–7× larger and context gr…](https://github.com/anthropics/claude-code/issues/116934) | Bug | +57 | 57 | 7 | bug, has repro, platform:windows |
-| 3 | anthropics/claude-code | [#114233 [BUG] Claude in Chrome blocks all of amazon.com (Amazon Ads, KDP reports, product pages) …](https://github.com/anthropics/claude-code/issues/114233) | Bug | +44 | 372 | 16 | bug, platform:macos, regression |
-| 4 | anthropics/claude-code | [#117830 [BUG] Screen reader mode: inline code markup is silently dropped from Claude's replies](https://github.com/anthropics/claude-code/issues/117830) | Bug | +33 | 33 | 5 | bug, has repro, platform:linux |
-| 5 | openai/codex | [#68860 [Dots] GPT-6.3 Astra is listed but native cloud subagent launch is rejected](https://github.com/openai/codex/issues/68860) | Bug | +30 | 30 | 4 | bug, subagent, dots |
-| 6 | openai/codex | [#69123 [BLATANT SCAM] 5x Codex silently downgrades BOTH gpt-6.3-astra & gpt-6.2-astra to garbage…](https://github.com/openai/codex/issues/69123) | Bug | +24 | 24 | 3 | bug, model-behavior, rate-limits |
-| 7 | anthropics/claude-code | [#116860 [BUG] Desktop (Windows): usage ring next to the model picker gone since Dec 13 web update](https://github.com/anthropics/claude-code/issues/116860) | Bug | +21 | 21 | 8 | bug, platform:windows, regression |
-| 8 | openai/codex | [#69290 [Windows] Skydive fails to open with “Unexpected Skydive process” when the Store package …](https://github.com/openai/codex/issues/69290) | Bug | +20 | 20 | 2 | bug, windows-os, app |
-| 9 | anthropics/claude-code | [#116970 [BUG] Desktop (Windows): Context card missing from the session panel](https://github.com/anthropics/claude-code/issues/116970) | Bug | +19 | 19 | 7 | bug, platform:windows, regression |
-| 10 | openai/codex | [#62732 CLI: local file links open in the sidebar viewer instead of the OS default app, and file_…](https://github.com/openai/codex/issues/62732) | Bug | +17 | 71 | 31 | bug, TUI, CLI |
+| 1 | openai/codex | [#70477 Models generate MIDI, music notation, or compose music at all without using the "sound" p…](https://github.com/openai/codex/issues/70477) | Bug | +88 | 88 | 4 | bug, model-behavior, CLI |
+| 2 | openai/codex | [#69123 [BLATANT SCAM] 5x Codex silently downgrades BOTH gpt-6.3-astra & gpt-6.2-astra to garbage…](https://github.com/openai/codex/issues/69123) | Bug | +41 | 69 | 10 | bug, model-behavior, rate-limits |
+| 3 | anthropics/claude-code | [#114233 [BUG] Claude in Chrome blocks all of amazon.com (Amazon Ads, KDP reports, product pages) …](https://github.com/anthropics/claude-code/issues/114233) | Bug | +23 | 394 | 23 | bug, platform:macos, regression |
+| 4 | anthropics/claude-code | [#107892 [Web] PR body gets a "Generated by Claude Code" footer although attribution.pr is empty](https://github.com/anthropics/claude-code/issues/107892) | Bug | +21 | 48 | 52 | bug, area:claude-code-web, platform:web |
+| 5 | openai/codex | [#70228 Pro $100: all selected models silently routed to gpt-5.6-luna, quota charged at flagship …](https://github.com/openai/codex/issues/70228) | Bug | +21 | 21 | 5 | bug, model-behavior, rate-limits |
+| 6 | openai/codex | [#69145 CLI: /plugins disconnects the TUI and leaves the conversation read-only when plugin/list …](https://github.com/openai/codex/issues/69145) | Bug | +15 | 20 | 10 | bug, windows-os, CLI |
+| 7 | anthropics/claude-code | [#120099 [BUG] Resets disappeared](https://github.com/anthropics/claude-code/issues/120099) | Bug | +15 | 15 | 4 | bug, platform:macos, area:cost |
+| 8 | openai/codex | [#68253 Codex App refuses to compose original music on one account, citing a hidden "system-level…](https://github.com/openai/codex/issues/68253) | Bug | +14 | 14 | 13 | bug, model-behavior, app |
+| 9 | openai/codex | [#70173 [Windows Desktop] Automatic thread titles fail with “Cannot read private member #J” even …](https://github.com/openai/codex/issues/70173) | Bug | +14 | 14 | 5 | bug, windows-os, app |
+| 10 | openai/codex | [#68860 [Dots] GPT-6.3 Astra is listed but native cloud subagent launch is rejected](https://github.com/openai/codex/issues/68860) | Bug | +13 | 43 | 11 | bug, subagent, dots |
 
 ## 覆盖范围 · Coverage
 
@@ -74,14 +74,14 @@ Each repository is searched in three windows by creation date, keeping the 100 m
 
 | Repo | 近 60 天 · last 60d | 60–365 天 · 60–365d | 全部时间 · all time |
 | --- | ---: | ---: | ---: |
-| anthropics/claude-code | ≥7 👍 (100/8,118) | ≥70 👍 (100/3,802) | ≥81 👍 (100/12,125) |
-| openai/codex | ≥7 👍 (100/8,881) | ≥37 👍 (100/21,135) | ≥44 👍 (100/30,162) |
-| anomalyco/opencode | ≥2 👍 (100/2,079) | ≥4 👍 (100/1,047) | ≥5 👍 (100/3,126) |
-| google-gemini/gemini-cli | ≥0 👍 (100/269) | ≥0 👍 (100/233) | ≥0 👍 (100/542) |
-| openclaw/openclaw | ≥0 👍 (100/4,199) | ≥1 👍 (100/2,030) | ≥1 👍 (100/6,229) |
-| NousResearch/hermes-agent | ≥1 👍 (100/8,008) | ≥6 👍 (100/14,151) | ≥6 👍 (100/22,159) |
-| cline/cline | ≥0 👍 (100/258) | ≥1 👍 (100/657) | ≥1 👍 (100/940) |
-| aaif-goose/goose | ≥0 👍 (100/297) | ≥0 👍 (100/163) | ≥0 👍 (100/460) |
+| anthropics/claude-code | ≥6 👍 (100/8,288) | ≥66 👍 (100/3,607) | ≥81 👍 (100/12,102) |
+| openai/codex | ≥7 👍 (100/8,700) | ≥37 👍 (100/22,339) | ≥44 👍 (100/31,192) |
+| anomalyco/opencode | ≥1 👍 (100/1,439) | ≥4 👍 (100/817) | ≥5 👍 (100/2,256) |
+| google-gemini/gemini-cli | ≥0 👍 (100/281) | ≥0 👍 (100/245) | ≥0 👍 (100/571) |
+| openclaw/openclaw | ≥0 👍 (100/4,351) | ≥1 👍 (100/2,192) | ≥1 👍 (100/6,543) |
+| NousResearch/hermes-agent | ≥1 👍 (100/7,842) | ≥6 👍 (100/15,017) | ≥7 👍 (100/22,859) |
+| cline/cline | ≥0 👍 (100/241) | ≥1 👍 (100/644) | ≥1 👍 (100/910) |
+| aaif-goose/goose | ≥0 👍 (100/325) | ≥0 👍 (100/182) | ≥0 👍 (100/507) |
 
 ## 编者点评 · Notes
 
